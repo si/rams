@@ -149,13 +149,25 @@ More Rams chat, every day, not just matchday:
 ## What's Next
 
 Middlesbrough - Away - Saturday 5 December 2026, KO 12:30 (7 days), Riverside Stadium
+
+
+## Say Hello to Super Rammy
+
+Spotted the new face on the cover image? Meet Super Rammy, the official SuperRams mascot.
+
+He's got the horns, the cape and the mask, and like the rest of us he's spent most of this season with his head in his hands. Yesterday he finally had something to cling on to: a clean sheet.
+
+He'll be popping up on our posts from now on, in the home kit at Pride Park and the pink away kit on the road. Next stop, the Riverside. Wish him luck.
+
+![Super Rammy, the SuperRams mascot: a cartoon ram superhero with gold horns and a black mask, giving a thumbs up, shown twice side by side. Left, home kit: white shirt with a gold S badge, black shorts and gold cape. Right, away kit: pink shirt, shorts and cape.](assets/2026-11-28-derby-0-0-watford/super-rammy-kits.jpg)
 ```
 
 ---
 
 ## Images
 
-- **Hero image:** generated with `tools/cover_image.js`, saved as `assets/2026-11-28-derby-0-0-watford/hero-derby-0-0-watford.jpg`. Derby side set to black (`--home-colour "#111111"`) because Derby's usual gold barely shows against Watford yellow.
+- **Hero image:** Si's edited version of the `tools/cover_image.js` output (Derby side black, plus Super Rammy holding a 0-0 shield), saved as `assets/2026-11-28-derby-0-0-watford/hero-derby-0-0-watford.jpg`.
+- **Super Rammy kits:** supplied by Si, saved as `assets/2026-11-28-derby-0-0-watford/super-rammy-kits.jpg` (master copy at `assets/mascot/super-rammy-kits.jpg`).
 - **Standings image:** generated with `tools/standings_image.py`, saved as `assets/2026-11-28-derby-0-0-watford/standings.png`.
 
 ## Still open

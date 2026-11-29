@@ -201,6 +201,14 @@ node tools/cover_image.js posts/assets/<slug>/hero-<slug>.jpg "<Home>" "<Away>" 
   if a kit/crest colour reads better for that fixture.
 - Look at the output before using it: long names auto-shrink to stay on
   their side of the diagonal, but check nothing crosses it.
+- **Super Rammy** (the SuperRams mascot: cartoon ram superhero, gold horns,
+  black mask, cape) was introduced with the Derby 0-0 Watford post (28
+  November 2026). Si adds him to the hero image by hand, posed to suit the
+  result, so expect an edited hero back from Si and swap it in. He has a
+  home kit (white shirt, black shorts, gold cape) and a pink away kit; the
+  reference sheet is `posts/assets/mascot/super-rammy-kits.jpg`. That post
+  ended with a one-off "## Say Hello to Super Rammy" section after What's
+  Next; don't repeat it in later posts unless Si asks.
 - Si's original Canva template is still at https://canva.link/zhp1gafamj0uzsa
   if he wants to hand-tweak one.
 
