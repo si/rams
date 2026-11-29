@@ -118,7 +118,24 @@ Five points from safety, and the bottom five have all played 18.
 
 ## In Their Words
 
-Agyemang back, two goals chalked off, and a clean sheet. Was the first one a foul, or did Keben go down too easily? And is a back three with Clarke in it the answer, or did we just catch Watford on a bad day? Tell us in the comments.
+Not everyone's buying the glimmer.
+
+![Bluesky post by Alvaro Pancisi (@apancisi.bsky.social), 17:57, 28 Nov 2026: "Mixed feelings about today's game. We really needed a win but the performance was much better. Lots of chances created but not converted, defence still too loose but a clean sheet. I suppose it's better to be disappointed at the result than disgusted at the performance. #dcfcfans #dcfc"](assets/2026-11-28-derby-0-0-watford/bsky-apancisi.png)
+
+> "I suppose it's better to be disappointed at the result than disgusted at the performance."
+> - [@apancisi.bsky.social](https://bsky.app/profile/apancisi.bsky.social/post/3n3fboxb3bc2r)
+
+![Bluesky post by Ben Wright (@iamzavagno.bsky.social), 17:37, 28 Nov 2026: "Watford were the worse team I've seen come to Pride Park in all season… Eustace thought they were a tough side… A handful of positives, but look at the opposition! This was a must win game and it finishes 0-0. Eustace has to go. We keep delaying as we edge closer to L1. #dcfc #dcfcfans" with two photos from inside Pride Park](assets/2026-11-28-derby-0-0-watford/bsky-iamzavagno.png)
+
+> "A handful of positives, but look at the opposition! This was a must win game and it finishes 0-0. Eustace has to go."
+> - [@iamzavagno.bsky.social](https://bsky.app/profile/iamzavagno.bsky.social/post/3n3fakgdjq22l)
+
+![Bluesky post by mimij9.bsky.social, 21:12, 28 Nov 2026: "I watched some of the game back. Firstly, the officials should hang their heads in shame. Secondly, Salvesen deserves a start in the next games. Thirdly, why the hell did he take Fraulo off, the subs made no sense? Fourthly, another manager gets more out of these players. #dcfc #dcfcfans"](assets/2026-11-28-derby-0-0-watford/bsky-mimij9.png)
+
+> "Firstly, the officials should hang their heads in shame. Secondly, Salvesen deserves a start in the next games. Thirdly, why the hell did he take Fraulo off, the subs made no sense?"
+> - [@mimij9.bsky.social](https://bsky.app/profile/mimij9.bsky.social/post/3n3fmlr57w22t)
+
+Glimmer or false dawn? Tell us in the comments.
 
 
 ## Find More SuperRams
@@ -144,7 +161,7 @@ Middlesbrough - Away - Saturday 5 December 2026, KO 12:30 (7 days), Riverside St
 ## Still open
 
 - **Sub minutes:** BBC has Agyemang and Mowatt on at 62'; dcfc.co.uk's report says 61'. Draft uses BBC's.
-- **In Their Words:** no fan quotes pulled. The fan-feed digest couldn't run (`FAN_FEED_URL` not set in this session) and the Bluesky API is blocked here, so this section is a comment prompt instead. Swap in quotes if you've got any.
+- **In Their Words:** quotes are the three Bluesky posts Si picked. Screenshots are rendered from Bluesky's embed (dark mode), so they have the embed's border and "Follow" link rather than last week's cleaner crop.
 - **"First clean sheet in a while":** not checked against the full season record, so it's deliberately vague. Tighten it if you know when the last one was.
 - **Boro kick-off:** BBC fixtures list 12:30; one search result said 15:00. Couldn't reach fixtur.es to confirm.
 - **Player notes** are from BBC's match data and the dcfc.co.uk report, not from watching. Add anything you saw yourself.
