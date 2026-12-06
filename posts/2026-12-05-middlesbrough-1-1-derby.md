@@ -119,9 +119,27 @@ Four points from safety, with everyone in the bottom five on 19 games.
 
 ## In Their Words
 
-No fan quotes this time, so over to you.
+![Bluesky post by AyrshireRam (@ayrshireram.bsky.social), 14:28, 5 Dec 2026: "Gutted. But we get a point away against top of the table team. #dcfcfans"](assets/2026-12-05-middlesbrough-1-1-derby/bsky-ayrshireram.png)
 
-Matt Clarke at the Riverside: best individual display of the season so far, or did Zetterström's early saves matter more? And be honest, would you have taken a point at 12:29? Tell us in the comments.
+> "Gutted. But we get a point away against top of the table team."
+> — [@ayrshireram.bsky.social](https://bsky.app/profile/ayrshireram.bsky.social/post/3n3wjbn53u22t)
+
+![Bluesky post by @timwhitemore.bsky.social, 14:32, 5 Dec 2026: "Point the least we deserved. Got to say we are SO much better defensively with players back. Cash quality despite being knackered. Nyambe good performance. Mowatt did well. This side is getting better. Ref petty. Boro fans vile. Fingers crossed for big Dave #dcfcfans #dcfc"](assets/2026-12-05-middlesbrough-1-1-derby/bsky-timwhitemore.png)
+
+> "Point the least we deserved. Got to say we are SO much better defensively with players back. Cash quality despite being knackered. Nyambe good performance. Mowatt did well. This side is getting better. Ref petty. Boro fans vile. Fingers crossed for big Dave"
+> — [@timwhitemore.bsky.social](https://bsky.app/profile/timwhitemore.bsky.social/post/3n3wjilb3vs2w)
+
+![Bluesky post by Daniel Warwick (@derbydaniel.bsky.social), 14:44, 5 Dec 2026: "Goes without saying that this needs to be used going forward to build on. We've had these moments and false dawns already this season. Performances and positives are important but it'll be points, both in the long and short term that, will decide our fate. #dcfcfans"](assets/2026-12-05-middlesbrough-1-1-derby/bsky-derbydaniel.png)
+
+> "Goes without saying that this needs to be used going forward to build on. We've had these moments and false dawns already this season. Performances and positives are important but it'll be points, both in the long and short term that, will decide our fate."
+> — [@derbydaniel.bsky.social](https://bsky.app/profile/derbydaniel.bsky.social/post/3n3wk5vey3s2q)
+
+And for 15 minutes on Saturday afternoon, bottom-of-the-league Derby were one of the most talked-about things on Bluesky. Both #dcfc and #dcfcfans made the trending tags, sandwiched between #lfc and #wordle. Not bad for 24th.
+
+![Bluesky post by @mimij9.bsky.social, 14:14, 5 Dec 2026: "#dcfc 💪😅", quoting Trending Tags: "BlueSky trending tags (15m): #lfc #ukraine #scs #dcfcfans #news #dcfc #wquers #wordle #birdoftheday #filmsky #blues #photography #writingcommunity #beachbirds #abolishice"](assets/2026-12-05-middlesbrough-1-1-derby/bsky-mimij9.png)
+
+> "#dcfc 💪😅"
+> — [@mimij9.bsky.social](https://bsky.app/profile/mimij9.bsky.social/post/3n3wiivnv5k2o)
 
 
 ## Find More SuperRams
@@ -147,7 +165,7 @@ Bristol City — Home — Wednesday 9 December 2026, KO 19:45 (4 days), Pride Pa
 ## Still open
 
 - **Ozoh minute:** BBC's match data has his booking on 16' and the Mowatt switch on 17'. BBC's prose says "after just 10 minutes" and dcfc.co.uk says the collision was on 12'. The draft uses BBC's data minutes; change if you saw it differently.
-- **In Their Words:** the fan-feed digest couldn't run (`FAN_FEED_URL` isn't set in this session) and Bluesky is blocked from here, so I used a comment-seeding prompt instead. Swap in 2-3 quotes if you want them.
+- **In Their Words:** four Bluesky posts picked by Si, fetched from Bluesky's public API with screenshots from its embed view (avatars don't load from here, so they show as grey circles; times are GMT). Tim Whitemore's quote is kept in full, including "Ref petty. Boro fans vile."; trim if you'd rather not run it.
 - **Distance:** approximate road miles, not measured.
 - **Formation:** not stated. BBC lists Cashin and Nyambe as wing-backs (looks like a back three of Robinson, Clarke, Sanderson), so the draft only says "wing-back" for Cashin.
 - **Next fixture:** from BBC Sport's fixture list; fixtur.es is blocked from this session, so not cross-checked there.
