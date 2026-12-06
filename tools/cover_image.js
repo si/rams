@@ -1,10 +1,13 @@
 #!/usr/bin/env node
 // Match cover art: diagonal split in each club's spot colour, crests in white
 // circles, score in the middle, club names underneath in Alfa Slab One,
-// competition and date along the top, SuperRams.com watermark bottom centre.
+// competition and date along the top, SuperRams.com watermark bottom right.
+// --mascot adds a transparent PNG (e.g. tools/mascots/super-rammy-disappointed.png)
+// in the middle between the two teams; the names move outwards to make room.
 //
 // Usage: node tools/cover_image.js <out.jpg|png> "<Home team>" "<Away team>" "<score>" --date YYYY-MM-DD
 //          [--competition "EFL Championship"]
+//          [--mascot tools/mascots/<file>.png]
 //          [--home-colour "#hex"] [--away-colour "#hex"] [--font path/to/font.woff2]
 // e.g.   node tools/cover_image.js hero.jpg "Southampton" "Derby County" "2 - 0" --date 2026-11-21
 //
@@ -33,6 +36,7 @@ const flag = n => { const i = args.indexOf(n); return i < 0 ? null : args.splice
 const homeColour = flag('--home-colour'), awayColour = flag('--away-colour');
 const competition = flag('--competition') || 'EFL Championship';
 const date = flag('--date');
+const mascot = flag('--mascot');
 const fontFile = flag('--font') || path.join(DIR, 'fonts', 'alfa-slab-one.woff2');
 const [out, home, away, score] = args;
 if (!score || !/^\d{4}-\d{2}-\d{2}$/.test(date || '')) {
@@ -51,9 +55,11 @@ const colour = (team, override) => {
 };
 const esc = s => s.replace(/&/g, '&amp;').replace(/</g, '&lt;');
 
-const side = (team, x) => `
+// With a mascot in the middle, names get narrower columns pushed outwards
+const NAME_W = mascot ? 620 : 720;
+const side = (team, x, nameX) => `
   <div class="badge" style="left:${x - 128}px"><img src="${crest(team)}"></div>
-  <div class="name" style="left:${x - 360}px">${esc(team)}</div>`;
+  <div class="name" style="left:${nameX - NAME_W / 2}px"><span>${esc(team)}</span></div>`;
 
 const html = `<!doctype html><html><head><style>
 @font-face { font-family: CoverFont; src: url(${dataUri(fontFile)}); }
@@ -68,16 +74,20 @@ body { width: 1920px; height: 1080px; position: relative; overflow: hidden;
 .score { position: absolute; left: 660px; width: 600px; top: 385px; transform: translateY(-50%);
          text-align: center; font-size: 150px; letter-spacing: 6px;
          -webkit-text-stroke: 10px #000; paint-order: stroke fill; }
-.name { position: absolute; width: 720px; top: 700px; transform: translateY(-50%);
+.name { position: absolute; width: ${NAME_W}px; top: 700px; transform: translateY(-50%);
         text-align: center; font-size: 128px; line-height: 132px; text-transform: uppercase;
         -webkit-text-stroke: 8px #000; paint-order: stroke fill; }
+.name span { display: inline-block; }
 .top { position: absolute; left: 0; right: 0; top: 70px; text-align: center;
        font-size: 48px; letter-spacing: 2px; -webkit-text-stroke: 6px #000; paint-order: stroke fill; }
-.mark { position: absolute; left: 0; right: 0; bottom: 36px; text-align: center;
+.mascot { position: absolute; left: 960px; bottom: 20px; height: 520px; transform: translateX(-50%);
+          filter: drop-shadow(0 8px 10px rgba(0,0,0,0.35)); }
+.mark { position: absolute; right: 48px; bottom: 36px; text-align: right;
         font-size: 40px; letter-spacing: 8px; text-transform: uppercase; color: rgba(255,255,255,0.6); }
 </style></head><body>
 <div class="home"></div>
-${side(home, 533)}${side(away, 1385)}
+${side(home, 533, mascot ? 400 : 533)}${side(away, 1385, mascot ? 1500 : 1385)}
+${mascot ? `<img class="mascot" src="${dataUri(mascot)}">` : ''}
 <div class="top">${esc(competition)} ${prettyDate}</div>
 <div class="score">${esc(score)}</div>
 <div class="mark">SuperRams.com</div>
@@ -89,12 +99,16 @@ ${side(home, 533)}${side(away, 1385)}
   await page.setContent(html);
   await page.evaluate(() => document.fonts.ready);
   // Shrink any name that still overflows its 720px column
-  await page.evaluate(() => document.querySelectorAll('.name').forEach(el => {
+  const dbg = await page.evaluate(() => [...document.querySelectorAll('.name')].map(el => {
     let s = 128;
-    while ((el.scrollWidth > el.clientWidth || el.offsetHeight > 280) && s > 60) {
+    const span = el.firstElementChild;
+    while ((span.offsetWidth > el.clientWidth || el.offsetHeight > 280) && s > 48) {
       s -= 4; el.style.fontSize = s + 'px'; el.style.lineHeight = (s + 4) + 'px';
     }
+    const a = span.getBoundingClientRect(), b = el.getBoundingClientRect();
+    return [el.textContent, s, a.left, a.right, b.left, b.right].join(' ');
   }));
+  if (process.env.COVER_DEBUG) console.log(dbg);
   const type = out.endsWith('.png') ? 'png' : 'jpeg';
   await page.screenshot({ path: out, type, ...(type === 'jpeg' ? { quality: 92 } : {}) });
   await browser.close();

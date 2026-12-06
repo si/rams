@@ -188,12 +188,15 @@ Si's Canva cover style: diagonal split in each club's spot colour (home
 left, away right), crests in white circles, score in the middle, club names
 underneath in white Alfa Slab One with a black outline, "EFL Championship <Day D Mon YYYY>"
 across the top (`--competition` to change it for cup games) and a subtle
-SUPERRAMS.COM watermark bottom centre.
+SUPERRAMS.COM watermark bottom right.
 
 ```
 node tools/cover_image.js posts/assets/<slug>/hero-<slug>.jpg "<Home>" "<Away>" "<h> - <a>" --date YYYY-MM-DD
 ```
 
+- Optional `--mascot tools/mascots/<file>.png` puts a Super Rammy cut-out
+  in the middle between the teams (names move outwards and shrink to fit).
+  `super-rammy-disappointed.png` is the one for draws and defeats.
 - Team names must match `tools/club_colours.json` / the crest slugs
   (e.g. "Derby County", "Preston North End"). Derby uses the ram head
   (`tools/crests/derby-county.svg`), everyone else their ESPN crest.

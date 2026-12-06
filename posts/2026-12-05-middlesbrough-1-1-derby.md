@@ -159,7 +159,7 @@ Bristol City — Home — Wednesday 9 December 2026, KO 19:45 (4 days), Pride Pa
 
 ## Images
 
-- **Hero image:** generated with `tools/cover_image.js`, saved as `assets/2026-12-05-middlesbrough-1-1-derby/hero-middlesbrough-1-1-derby.jpg`.
+- **Hero image:** generated with `tools/cover_image.js --mascot tools/mascots/super-rammy-disappointed.png`, saved as `assets/2026-12-05-middlesbrough-1-1-derby/hero-middlesbrough-1-1-derby.jpg`.
 - **Standings image:** generated with `tools/standings_image.py`, saved as `assets/2026-12-05-middlesbrough-1-1-derby/standings.png`. Post-match and current: BBC table updated 6 Dec 13:58, every team in the bottom five on 19 games.
 
 ## Still open
