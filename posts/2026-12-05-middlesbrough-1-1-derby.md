@@ -1,6 +1,6 @@
 # Draft: Middlesbrough 1-1 Derby County
 
-- **Published:** not yet, drafted against the `patreon-match-post` skill format.
+- **Published:** 6 Dec 2026, https://www.patreon.com/derbycounty/posts/middlesbrough-1-177451067
 - **Fixture:** EFL Championship, Matchday 19, Riverside Stadium, Saturday 5 December 2026, KO 12:30 - Derby away.
 - **Status:** draft for review. Score, XI, squad numbers, subs, bookings, attendance and the table are from BBC Sport's match page and table (fetched 6 Dec), cross-checked against dcfc.co.uk's report and team news. See "Still open" at the bottom.
 
