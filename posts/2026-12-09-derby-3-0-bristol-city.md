@@ -2,7 +2,7 @@
 
 - **Published:** not yet, drafted against the `patreon-match-post` skill format.
 - **Fixture:** EFL Championship, Pride Park, Wednesday 9 December 2026, KO 19:45 - Derby home.
-- **Status:** NOT ready to publish. Score, scorers, XI (per dcfc.co.uk team news), attendance and next fixture are sourced. Subs, bookings, squad numbers for four starters and the full table could not be confirmed (ESPN/BBC blocked this session, search snippets only). See "Still open" below. Bracketed `[CHECK: ...]` items must be cleared before the Patreon handoff.
+- **Status:** XI, formation, subs, bookings, assists, attendance and the table are checked against Si's BBC match-page and table screenshots (10 Dec). Only "In Their Words" still has a `[CHECK: ...]` to clear before the Patreon handoff.
 
 ---
 
@@ -31,7 +31,7 @@ Full breakdown for patrons below 👇
 ```
 ## The Match
 
-EFL Championship, Matchday 21
+EFL Championship, Matchday 20
 Derby County vs Bristol City
 Wednesday 9 December 2026, KO 19:45
 Pride Park Stadium, Derby
@@ -40,35 +40,44 @@ Pride Park Stadium, Derby
 ## Starting XI Rams
 
 ⚪ #1 — Jacob Widell Zetterström
-⚪ #TBC — Clarke
-⚪ #TBC — Agyemang
+⚪ #23 — Joe Ward
 ⚪ #28 — Dion Sanderson
+⚪ #5 — Matt Clarke
 ⚪ #14 — Jack Robinson
+⚪ #26 — Ryan Hedges
+⚪ #29 — Oscar Fraulo
 ⚪ #20 — Alex Mowatt
 ⚪ #8 — Bobby Clark
-⚪ #TBC — Joe Ward
-⚪ #TBC — Ryan Hedges
-⚪ #29 — Oscar Fraulo
+⚪ #7 — Patrick Agyemang
 ⚪ #9 — Carlton Morris (c)
 
-[CHECK: formation, first names for Clarke and Agyemang, numbers marked TBC]
+(5-3-2)
 
 
 ## Subs
 
-[CHECK: substitutions and minutes. Szmodics must have come on (88' goal). Nyambe and Cashin were named on the bench.]
+**65'** Agyemang ↓ · ↑ Brewster
+**73'** Morris ↓ · ↑ Szmodics
+**85'** Hedges ↓ · ↑ Cashin
+**85'** Clark ↓ · ↑ Salvesen
 
 
 ## The People, Not Just the Sheet
 
+### Dion Sanderson
+Set up the opener. Fraulo's goal on 19' is credited to Sanderson's assist, and he was part of a back five that kept Bristol City out all night. A centre-back with an assist is the best news we've had since the last time that happened.
+
 ### Oscar Fraulo
-Goal on 19', and credited with an assist as well. A proper outstanding night. The72 ran the numbers on his display and called it "outstanding". We'll let a stats site say it so we don't have to.
+Goal on 19' and the assist for Szmodics on 88'. Two goal involvements in a 3-0 win, and The72 called his performance "outstanding". We'll let a stats site say it so we don't have to.
+
+### Joe Ward
+Provided the assist for Bobby Clark's goal on 64', coming in at right wing-back. Quiet night otherwise, which is all you want from a wing-back when you're 2-0 up.
 
 ### Bobby Clark
-Second-half goal to make it two, and the game was over as a contest. Midfielders scoring is a thing we'd forgotten was legal.
+Scored on 64' to make it two and settle things. Midfielders scoring is a thing we'd forgotten was legal. Off on 85' for Salvesen.
 
 ### Sammie Szmodics
-On the pitch at the end and made the most of it: clear through on 88', rounded Tickle, three-nil. Two minutes from time is a perfectly good moment to remind everyone he can do that.
+On for Morris on 73', and in the book fifteen minutes later: clear through on 88' with Fraulo's pass, round Tickle, three-nil. Two minutes from time is a perfectly good moment to remind everyone he can do that.
 
 ### Jacob Zetterström
 Denied Elijah Adebayo in the first half in the one moment Bristol City looked like they'd get a goal back. The clean sheet owes plenty to him.
@@ -76,15 +85,15 @@ Denied Elijah Adebayo in the first half in the one moment Bristol City looked li
 ### Alex Mowatt
 In for the injured David Ozoh, and Eustace's side didn't miss a beat. Boring, tidy, effective. High praise from us.
 
-### Ryan Hedges and Joe Ward
-Both back out wide, both in the side for a win. Don't tell Eustace what he's got right, he might ruin it.
+### Eiran Cashin
+On for Hedges on 85' and booked in stoppage time, 90+2'. Five minutes on the pitch, one yellow card. Efficient, in its way.
 
 
 ## Stats Snapshot
 
 Goals: 19' Oscar Fraulo, 64' Bobby Clark, 88' Sammie Szmodics
-Bookings: [CHECK: none found in search results]
-Attendance: 24,269 (per ESPN). Bristol City away fans figure not published.
+Bookings: (90+2') Eiran Cashin, yellow
+Attendance: 24,269. Away fans figure not published.
 
 
 ## The Read
@@ -93,14 +102,18 @@ Let's not get carried away. Bristol City came in winless in seven and lost their
 
 But we've not been doing it. A clean sheet, three goals, three points and a fairly comfortable evening is the kind of thing that happens to other clubs. We'll enjoy it.
 
+Eustace went to a back five with Fraulo, Mowatt and Clark in midfield and it did the job. Whether he keeps it for Blackburn is the question.
+
 Two points off safety. Blackburn away on Saturday is the first chance to show it wasn't a one-off.
 
 
 ## Standings
 
-Derby are now 23rd in the table with 15 points, above Preston North End and below Burnley.
+Derby are now 23rd in the table with 15 points from 20 games and a goal difference of -18, above Preston North End and below Burnley.
 
-[CHECK: full table. One search snapshot after the game had 21 Watford 17, 22 Burnley 16, 23 Derby 15, 24 Preston 14. Games played and goal difference not found, so no `standings.png` yet. Run `tools/standings_image.py` once P and GD are confirmed.]
+![Championship table, 20th to 24th: 20 Bristol City, P20, 19 pts, GD -16. 21 Watford, P20, 17 pts, GD -16. 22 Burnley, P20, 16 pts, GD -10. 23 Derby County (highlighted), P20, 15 pts, GD -18. 24 Preston North End, P20, 14 pts, GD -14.](assets/2026-12-09-derby-3-0-bristol-city/standings.png)
+
+Two points off Watford, with a worse goal difference than all of them.
 
 
 ## In Their Words
@@ -126,18 +139,18 @@ Blackburn Rovers — Away — Saturday 12 December 2026, KO 15:00 (3 days), Ewoo
 ## Images
 
 - **Hero image:** generated with `tools/cover_image.js`, saved as `assets/2026-12-09-derby-3-0-bristol-city/hero-derby-3-0-bristol-city.jpg`. Not yet looked at.
-- **Standings image:** not generated, waiting on confirmed table.
+- **Standings image:** generated to `assets/2026-12-09-derby-3-0-bristol-city/standings.png` from Si's table screenshot.
 
 ## Still open
 
-- **Subs and bookings:** not in any search snippet. Get them from the dcfc.co.uk match report or BBC.
-- **Squad numbers (Clarke, Agyemang, Ward, Hedges):** TBC. Fraulo #29 is from a single aggregator.
-- **Formation and first names (Clarke, Agyemang):** not confirmed.
-- **Table:** single-source snapshot, no P or GD. Sources disagree on Derby's margin to safety (Sky/others say two points).
-- **Blackburn KO:** most sources say 15:00 (a few say 16:00 or 13:00). Not official, and fixtur.es not reachable. Check before publishing.
+- **In Their Words:** no fan-feed digest, so no quotes yet.
+- **Blackburn KO:** most sources say 15:00 (a few say 16:00 or 13:00). Not official; fixtur.es not reachable. Check before publishing.
 - **Skubala exit:** reported by one search source only.
 - **Eustace quotes:** the Sky report has some but the text was cut off, so none used.
-- **Player tracker:** not updated by this draft.
+- **Wing-back roles and the "Eustace went to a back five" line:** from the BBC 5-3-2 graphic only, not from watching. Add what you saw.
+- **Mowatt in for Ozoh (injured):** from dcfc.co.uk team news.
+- **Hero image:** generated, not yet looked at.
+- **Player tracker:** not updated.
 
 ## Sources
 
