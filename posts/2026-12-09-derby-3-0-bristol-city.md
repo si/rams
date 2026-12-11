@@ -2,7 +2,7 @@
 
 - **Published:** not yet, drafted against the `patreon-match-post` skill format.
 - **Fixture:** EFL Championship, Pride Park, Wednesday 9 December 2026, KO 19:45 - Derby home.
-- **Status:** XI, formation, subs, bookings, assists, attendance and the table are checked against Si's BBC match-page and table screenshots (10 Dec). Only "In Their Words" still has a `[CHECK: ...]` to clear before the Patreon handoff.
+- **Status:** XI, formation, subs, bookings, assists, attendance and the table are checked against Si's BBC match-page and table screenshots (10 Dec). No `[CHECK]` placeholders left. Fan quotes from the four Bluesky posts Si supplied (11 Dec).
 
 ---
 
@@ -118,7 +118,17 @@ Two points off Watford, with a worse goal difference than all of them.
 
 ## In Their Words
 
-[CHECK: fan-feed digest not available (FAN_FEED_URL not set, fixture not added). Pull 2-3 quotes from Bluesky/Facebook, or cut this section.]
+> "Well we all needed that. Convincing win and clean sheet against a poor Bristol City side. Fraulo absolutely everywhere and has a goal and an assist."
+> — [@mimij9.bsky.social](https://bsky.app/profile/mimij9.bsky.social/post/3n4bczdqow22i)
+
+> "Job done. Some promising signs against a poor side. A real confidence booster and some solid performances. Fraulo wholesome to watch, deserved MOTM. Pat a handful already. Hedges excellent. A lot more to come. What is this madness?!"
+> — [@timwhitemore.bsky.social](https://bsky.app/profile/timwhitemore.bsky.social/post/3n4bd6wze5s2k)
+
+> "Zetterstrom had his tests but was more than equal to them. Spot on from JE today. Fraulo is a must start!"
+> — [Kev Woods (@kev-woods.bsky.social)](https://bsky.app/profile/kev-woods.bsky.social/post/3n4bd6j5aak2u)
+
+> "#dcfc deliver in a must-win game. Fraulo showed class in a system which suits him. JWZ put in a complete performance - totally on it. [...] Bristol City are in trouble - Derby ruthless in taking advantage"
+> — [@derbycountyblog.bsky.social](https://bsky.app/profile/derbycountyblog.bsky.social/post/3n4bdtmzhr22j)
 
 
 ## Find More SuperRams
@@ -143,7 +153,7 @@ Blackburn Rovers — Away — Saturday 12 December 2026, KO 15:00 (3 days), Ewoo
 
 ## Still open
 
-- **In Their Words:** no fan-feed digest, so no quotes yet.
+- **In Their Words:** text quotes only; the earlier posts also embedded Bluesky screenshots (`bsky-*.png`), which this draft doesn't have. Kev Woods' "2 assists" for Fraulo disagrees with BBC (one assist), so that part is left out of the quote.
 - **Blackburn KO:** most sources say 15:00 (a few say 16:00 or 13:00). Not official; fixtur.es not reachable. Check before publishing.
 - **Skubala exit:** reported by one search source only.
 - **Eustace quotes:** the Sky report has some but the text was cut off, so none used.
