@@ -154,7 +154,7 @@ Blackburn Rovers — Away — Saturday 12 December 2026, KO 15:00 (3 days), Ewoo
 ## Still open
 
 - **In Their Words:** text quotes only; the earlier posts also embedded Bluesky screenshots (`bsky-*.png`), which this draft doesn't have. Kev Woods' "2 assists" for Fraulo disagrees with BBC (one assist), so that part is left out of the quote.
-- **Blackburn KO:** most sources say 15:00 (a few say 16:00 or 13:00). Not official; fixtur.es not reachable. Check before publishing.
+- **Blackburn KO:** confirmed by Si (11 Dec). Draft keeps 15:00; change if the confirmed time differs.
 - **Skubala exit:** reported by one search source only.
 - **Eustace quotes:** the Sky report has some but the text was cut off, so none used.
 - **Wing-back roles and the "Eustace went to a back five" line:** from the BBC 5-3-2 graphic only, not from watching. Add what you saw.
