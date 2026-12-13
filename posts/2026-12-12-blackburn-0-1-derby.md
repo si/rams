@@ -82,8 +82,8 @@ Came on for Morris on 61 and was straight into it, a ball across goal on 69 that
 
 Goals: 56' Szmodics
 Bookings: none reported
-Attendance: not found. Away fans figure not published.
-Distance travelled: approximately 85 miles from Pride Park to Ewood Park (estimate, check)
+Attendance: not yet published. Away fans figure not published.
+Distance travelled: approximately 90 miles from Pride Park to Ewood Park
 
 
 ## The Read
@@ -153,7 +153,7 @@ Lincoln City — Home — Saturday 19 December 2026, KO 15:00 (7 days). Per [fix
 
 - **Squad numbers.** Cashin #44 is confirmed on his dcfc.co.uk 2026/27 player profile. The others (Clarke #5, Clark #8, Ward #23, Hedges #26, Szmodics #11, Brewster #10, Sanderson #28) come from earlier drafts, not this match's sources. Salvesen and Bilbija appear only as subs, no numbers used.
 - **Standings.** From dcfc.co.uk's table widget, pulled after the match, with all teams shown on 21 played. If anything has changed since, regenerate `standings.png`.
-- **Attendance, bookings, distance.** No attendance or bookings found. 85 miles is my estimate for Pride Park to Ewood Park, not a measured figure.
+- **Attendance, bookings, distance.** No attendance or bookings found. The body says approximately 90 miles for Pride Park to Ewood Park. That's a rough road estimate, not a measured figure, so check it.
 - **Back three.** The club report doesn't state the formation. "Back three" is inferred from the team news listing Cashin alongside Clarke and Sanderson "in the heart of defence". Check.
 - **Late penalty.** Kev Woods says Cantwell missed a late penalty for Blackburn, Tim Whitemore says he's "not sure it was a pen" and Derbydaniel mentions "a bit of luck at the end". The club report doesn't mention a penalty and I couldn't confirm it elsewhere, so it's not in the body. Check it, then add it to the Read and (if it's right) the Cantwell story.
 - **Szmodics minute.** The club report says 56'. Kev Woods says 55'. Used 56'.
