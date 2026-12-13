@@ -3,6 +3,12 @@ Patreon, in order, with copy buttons, plus the images to upload where they go.
 
 Usage: python3 tools/patreon_handoff.py posts/<post>.md <out.html>
 
+Each image card also gets an "Open full-size image" link to a copy of the image
+saved in an img/ folder next to <out.html>. Publish that folder with the page
+(publish_files: index.html plus img/*) so the link opens the bare image in the
+browser, where iPhone long-press > Add to Photos works even when the artifact
+frame blocks copy, save and long-press.
+
 Reads the post draft's "Title field", "Public preview" and "Patrons-only body"
 code blocks, splits the body at its images, finds the hero image in the post's
 assets folder and lists "Still open" items as pre-publish checks. Publish the
@@ -14,6 +20,7 @@ import html
 import mimetypes
 import os
 import re
+import shutil
 import sys
 
 
@@ -125,14 +132,19 @@ def main():
   <div class="copytext{' rich' if rich else ''}" id="t{n}" data-md="{html.escape(md_text)}">{md_to_html(md_text) if rich else html.escape(md_text)}</div>
 </section>"""
 
+    img_dir = os.path.join(os.path.dirname(os.path.abspath(out)), "img")
+    os.makedirs(img_dir, exist_ok=True)
+
     def image_card(label, alt, path, hint):
         nonlocal n
         n += 1
         fname = os.path.basename(path)
+        shutil.copyfile(path, os.path.join(img_dir, fname))
         return f"""
 <section class="card img" id="c{n}">
   <header><span class="step">{n}</span><h2>{html.escape(label)}</h2>
-    <span class="btns"><button class="btn" data-img="i{n}">Copy image</button>
+    <span class="btns"><a class="btn open" href="img/{html.escape(fname)}" target="_blank" rel="noopener">Open full-size image</a>
+    <button class="btn" data-img="i{n}">Copy image</button>
     <button class="btn save" data-save="i{n}" data-name="{html.escape(fname)}" hidden>Save {html.escape(fname)}</button></span></header>
   <p class="hint">{hint}</p>
   <img id="i{n}" src="{data_uri(path)}" alt="{html.escape(alt)}">
@@ -206,6 +218,7 @@ h1 { font: 34px/1.15 var(--display); margin: 6px 0 4px; text-wrap: balance; }
 .btns { display: flex; gap: 8px; flex-wrap: wrap; }
 .btn { font: 600 14px var(--body); border: 1px solid var(--fg); background: var(--fg); color: var(--bg);
   border-radius: 6px; padding: 7px 14px; cursor: pointer; }
+.btn.open { text-decoration: none; display: inline-block; }
 .btn.save, .btn.small { background: transparent; color: var(--fg); }
 .btn.small { padding: 3px 10px; font-size: 13px; }
 .btn:focus-visible { outline: 3px solid var(--gold); outline-offset: 2px; }
@@ -268,7 +281,7 @@ document.querySelectorAll('[data-img]').forEach(btn => btn.addEventListener('cli
     if (!window.ClipboardItem) throw new Error('no clipboard');
     await navigator.clipboard.write([new ClipboardItem({'image/png': pngBlob(img)})]);
     flash(btn, 'Copied');
-  } catch (e) { toast('Copy not allowed here: right-click or long-press the image to save it'); }
+  } catch (e) { toast('Copy not allowed here: use Open full-size image, then long-press it to save'); }
 }));
 
 (async () => {
@@ -287,7 +300,7 @@ document.querySelectorAll('[data-img]').forEach(btn => btn.addEventListener('cli
         if (e && ['unavailable', 'not_granted', 'capability_disabled', 'capability_removed'].includes(e.code)) {
           document.querySelectorAll('[data-save]').forEach(b => b.hidden = true);
         }
-        toast(e && e.code === 'rate_limited' ? 'A save is already open, try again in a moment' : 'Couldn’t save: right-click or long-press the image instead');
+        toast(e && e.code === 'rate_limited' ? 'A save is already open, try again in a moment' : 'Couldn’t save: use Open full-size image, then long-press it');
       }
     });
   });
