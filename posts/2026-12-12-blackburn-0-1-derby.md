@@ -39,7 +39,7 @@ Ewood Park, Blackburn
 
 ⚪ #1 — Jacob Widell Zetterström
 ⚪ #5 — Matt Clarke
-⚪ #TBC — Eiran Cashin
+⚪ #44 — Eiran Cashin
 ⚪ #28 — Dion Sanderson
 ⚪ #23 — Joe Ward
 ⚪ #26 — Ryan Hedges
@@ -133,7 +133,7 @@ Lincoln City — Home — Saturday 19 December 2026, KO 15:00 (7 days). Per [fix
 
 ## Still open
 
-- **Squad numbers.** Cashin is `#TBC`. Others (Clarke #5, Clark #8, Ward #23, Hedges #26, Szmodics #11, Brewster #10, Sanderson #28) come from earlier drafts, not this match's sources. Salvesen and Bilbija appear only as subs, no numbers used.
+- **Squad numbers.** Cashin #44 is confirmed on his dcfc.co.uk 2026/27 player profile. The others (Clarke #5, Clark #8, Ward #23, Hedges #26, Szmodics #11, Brewster #10, Sanderson #28) come from earlier drafts, not this match's sources. Salvesen and Bilbija appear only as subs, no numbers used.
 - **Standings.** From dcfc.co.uk's table widget, pulled after the match, with all teams shown on 21 played. If anything has changed since, regenerate `standings.png`.
 - **Attendance, bookings, distance.** No attendance or bookings found. 85 miles is my estimate for Pride Park to Ewood Park, not a measured figure.
 - **Back three.** The club report doesn't state the formation. "Back three" is inferred from the team news listing Cashin alongside Clarke and Sanderson "in the heart of defence". Check.
