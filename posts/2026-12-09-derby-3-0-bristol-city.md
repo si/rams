@@ -167,7 +167,7 @@ Blackburn Rovers — Away — Saturday 12 December 2026, KO 15:00 (3 days), Ewoo
 - **Eustace quotes:** the Sky report has some but the text was cut off, so none used.
 - **Wing-back roles and the "Eustace went to a back five" line:** from the BBC 5-3-2 graphic only, not from watching. Add what you saw.
 - **Mowatt in for Ozoh (injured):** from dcfc.co.uk team news.
-- **Hero image:** generated, not yet looked at.
+- **Hero image:** generated with the home-kit mascot in place of Derby's crest, and checked.
 - **Player tracker:** not updated.
 
 ## Sources
