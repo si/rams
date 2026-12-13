@@ -108,7 +108,25 @@ Watford are level with us on goal difference and one point behind, with Bristol 
 
 ## In Their Words
 
-We couldn't pull any fan posts for this one. Szmodics scoring against his old club, a back three that held, or the near-misses: what stood out for you?
+![Bluesky post by Daniel Warwick (@derbydaniel.bsky.social), 16:54, 12 Dec 2026: "And breathe. Always felt like it would be a tight game settled by one goal. They had a couple of great chances but didn’t take them. We took one, could have had another, then defended it out fairly comfortably. Another clean sheet. Another win. A bit of luck at the end. #dcfcfans"](assets/2026-12-12-blackburn-0-1-derby/bsky-derbydaniel.png)
+
+> "Always felt like it would be a tight game settled by one goal. They had a couple of great chances but didn’t take them. We took one, could have had another, then defended it out fairly comfortably. Another clean sheet. Another win."
+> — [Daniel Warwick (@derbydaniel.bsky.social)](https://bsky.app/profile/derbydaniel.bsky.social/post/3n4ieplocak2w)
+
+![Bluesky post by timwhitemore.bsky.social (@timwhitemore.bsky.social), 16:56, 12 Dec 2026: "Richly deserved win. Solid from back to front. Better chances and better side. Not sure it was a pen but who cares. A real team performance! #dcfcfans #dcfc"](assets/2026-12-12-blackburn-0-1-derby/bsky-timwhitemore.png)
+
+> "Richly deserved win. Solid from back to front. Better chances and better side. Not sure it was a pen but who cares. A real team performance!"
+> — [@timwhitemore.bsky.social](https://bsky.app/profile/timwhitemore.bsky.social/post/3n4ieso56ek2r)
+
+![Bluesky post by Kev Woods (@kev-woods.bsky.social), 16:55, 12 Dec 2026: "And that's time! Derby win again! Szmodics(won't hear a bad word against him) with the winner on 55 mins. But credit for the win goes to Tod Cantwell who missed a late late Pen for Rovers. It's still rising i hear.. My Gods peeps that was a tense ending.. We are out of the bottom 3! #dcfc #dcfcfans"](assets/2026-12-12-blackburn-0-1-derby/bsky-kevwoods.png)
+
+> "Szmodics(won't hear a bad word against him) with the winner on 55 mins. But credit for the win goes to Tod Cantwell who missed a late late Pen for Rovers. [...] We are out of the bottom 3!"
+> — [Kev Woods (@kev-woods.bsky.social)](https://bsky.app/profile/kev-woods.bsky.social/post/3n4iercuayc2z)
+
+![Bluesky post by mimij9.bsky.social (@mimij9.bsky.social), 16:55, 12 Dec 2026: "MASSIVE!!! Absolutely fucking MASSIVE Well played. Every man did his bit. Clarke outstanding Mowatt outstanding. Unbeaten in 5 #dcfc #dcfcfans"](assets/2026-12-12-blackburn-0-1-derby/bsky-mimij9.png)
+
+> "Well played. Every man did his bit. Clarke outstanding. Mowatt outstanding."
+> — [@mimij9.bsky.social](https://bsky.app/profile/mimij9.bsky.social/post/3n4ieq67uf22v)
 
 
 ## Find More SuperRams
@@ -137,7 +155,9 @@ Lincoln City — Home — Saturday 19 December 2026, KO 15:00 (7 days). Per [fix
 - **Standings.** From dcfc.co.uk's table widget, pulled after the match, with all teams shown on 21 played. If anything has changed since, regenerate `standings.png`.
 - **Attendance, bookings, distance.** No attendance or bookings found. 85 miles is my estimate for Pride Park to Ewood Park, not a measured figure.
 - **Back three.** The club report doesn't state the formation. "Back three" is inferred from the team news listing Cashin alongside Clarke and Sanderson "in the heart of defence". Check.
-- **Fan quotes.** The fan-feed digest errored (`FAN_FEED_URL` not set) and Bluesky search returned a 403, so "In Their Words" is a comment prompt instead of pulled quotes.
+- **Late penalty.** Kev Woods says Cantwell missed a late penalty for Blackburn, Tim Whitemore says he's "not sure it was a pen" and Derbydaniel mentions "a bit of luck at the end". The club report doesn't mention a penalty and I couldn't confirm it elsewhere, so it's not in the body. Check it, then add it to the Read and (if it's right) the Cantwell story.
+- **Szmodics minute.** The club report says 56'. Kev Woods says 55'. Used 56'.
+- **Fan quotes.** Four posts you supplied, checked against the live Bluesky posts (13 Dec), screenshots in `assets/`. mimij9's post swears ("Absolutely fucking MASSIVE"), so her quote uses the clean lines only, but the screenshot shows the lot. Kev Woods' quote trims the end to the bottom-three line.
 - **Player notes** are from the club's match report, not from watching.
 - **Player tracker:** not updated.
 
