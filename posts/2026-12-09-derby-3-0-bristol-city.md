@@ -118,14 +118,22 @@ Two points off Watford, with a worse goal difference than all of them.
 
 ## In Their Words
 
+![Bluesky post by mimij9.bsky.social (@mimij9.bsky.social), 21:35, 9 Dec 2026: "Well we all needed that. Convincing win and clean sheet against a poor Bristol City side. Fraulo absolutely everywhere and has a goal and an assist. Bobby Clarke, goal and his best performance this season? Special mention to Robinson and Hedges as well as the dependable Jacob. #dcfc #dcfcfans"](assets/2026-12-09-derby-3-0-bristol-city/bsky-mimij9.png)
+
 > "Well we all needed that. Convincing win and clean sheet against a poor Bristol City side. Fraulo absolutely everywhere and has a goal and an assist."
 > — [@mimij9.bsky.social](https://bsky.app/profile/mimij9.bsky.social/post/3n4bczdqow22i)
+
+![Bluesky post by timwhitemore.bsky.social (@timwhitemore.bsky.social), 21:39, 9 Dec 2026: "Job done. Some promising signs against a poor side. A real confidence booster and some solid performances. Fraulo wholesome to watch, deserved MOTM. Pat a handful already. Hedges excellent. A lot more to come. What is this madness?! #dcfcfans #dcfc"](assets/2026-12-09-derby-3-0-bristol-city/bsky-timwhitemore.png)
 
 > "Job done. Some promising signs against a poor side. A real confidence booster and some solid performances. Fraulo wholesome to watch, deserved MOTM. Pat a handful already. Hedges excellent. A lot more to come. What is this madness?!"
 > — [@timwhitemore.bsky.social](https://bsky.app/profile/timwhitemore.bsky.social/post/3n4bd6wze5s2k)
 
+![Bluesky post by Kev Woods (@kev-woods.bsky.social), 21:38, 9 Dec 2026: "And that's time at PP. #dcfc 3-0 #BCFC A convincing victory from the rams with Oscar running the show out there 1 goal and 2 assists from our MOTM. Bobby and Szmodics with the other 2. Zetterstrom had his tests but was more than equal to them. Spot on from JE today. Fraulo is a must start! #dcfcfans"](assets/2026-12-09-derby-3-0-bristol-city/bsky-kevwoods.png)
+
 > "Zetterstrom had his tests but was more than equal to them. Spot on from JE today. Fraulo is a must start!"
 > — [Kev Woods (@kev-woods.bsky.social)](https://bsky.app/profile/kev-woods.bsky.social/post/3n4bd6j5aak2u)
+
+![Bluesky post by Derby County Blog (@derbycountyblog.bsky.social), 21:50, 9 Dec 2026: "#dcfc deliver in a must-win game. Fraulo showed class in a system which suits him. JWZ put in a complete performance - totally on it. Flashes of the old Big Pat in the first half, when he tortured Eile. But I could go through them all. Bristol City are in trouble - Derby ruthless in taking advantage"](assets/2026-12-09-derby-3-0-bristol-city/bsky-derbycountyblog.png)
 
 > "#dcfc deliver in a must-win game. Fraulo showed class in a system which suits him. JWZ put in a complete performance - totally on it. [...] Bristol City are in trouble - Derby ruthless in taking advantage"
 > — [@derbycountyblog.bsky.social](https://bsky.app/profile/derbycountyblog.bsky.social/post/3n4bdtmzhr22j)
@@ -153,7 +161,7 @@ Blackburn Rovers — Away — Saturday 12 December 2026, KO 15:00 (3 days), Ewoo
 
 ## Still open
 
-- **In Their Words:** text quotes only; the earlier posts also embedded Bluesky screenshots (`bsky-*.png`), which this draft doesn't have. Kev Woods' "2 assists" for Fraulo disagrees with BBC (one assist), so that part is left out of the quote.
+- **In Their Words:** all four quotes checked word for word against the live Bluesky posts (13 Dec), and screenshots added as `bsky-*.png`. Kev Woods' "2 assists" for Fraulo disagrees with BBC (one assist). His quote leaves that part out, but his screenshot shows it, so drop that image if you'd rather not carry it.
 - **Blackburn KO:** confirmed by Si (11 Dec). Draft keeps 15:00; change if the confirmed time differs.
 - **Skubala exit:** reported by one search source only.
 - **Eustace quotes:** the Sky report has some but the text was cut off, so none used.
