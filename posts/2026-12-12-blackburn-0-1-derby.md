@@ -60,16 +60,16 @@ Ewood Park, Blackburn
 ## The People, Not Just the Sheet
 
 ### Sam Szmodics
-Beat his old club on 56 minutes, a low drive from about 20 yards after Bobby Clark's pass inside. He should have had it earlier, mind: Beyuku got a leg to his one-on-one chance on 33, and late on he rounded the keeper only for Baradji to block it on the line. Two near things either side of the goal, which is two more than we usually get.
+Beat his old club on 56 minutes, a low drive from about 20 yards after Bobby Clark's pass inside. He should have had it earlier, mind: Beyuku got a leg to his one-on-one chance on 33, and late on he rounded the keeper only for Baradji to block it on the line. Two near things either side of the goal, and he'll want both back.
 
 ### Jacob Zetterström
-Made himself big to stop Cantwell one-on-one on 18 after Baradji ran in behind. The only real save he had to make all game, but it's the one that would have changed the whole afternoon.
+Made himself big to stop Cantwell one-on-one on 18 after Baradji ran in behind. The one big save the club report singles out, and the one that would have changed the whole afternoon.
 
 ### Carlton Morris
-Captain, our first real chance of the game on 22 minutes, a header from Cashin's ball over the top that he put wide. Off on 61. Headed wide when he should have hit the target, and that was that.
+Captain, and he had our first real chance on 22 minutes: a header from Cashin's ball from deep that went wide. Off on 61 for Salvesen.
 
 ### Rhian Brewster
-Wound up and blasted over from the edge of the area on 27 when he had space to pick his spot. Had a better night than that suggests, winning a free kick in stoppage time at the end of the first half,, though the shot itself wasn't the finish we wanted.
+Wound up and blasted over from the edge of the area on 27 when he had space to pick his spot. Better running than that shot suggests, though: he won the free kick in first-half stoppage time. Off on 61 for Bilbija.
 
 ### Eiran Cashin
 Back in the XI after Wednesday on the bench, in a back three with Clarke and Sanderson. A clean sheet is a clean sheet, and his ball from deep set up the Morris header.
