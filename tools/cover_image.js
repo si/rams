@@ -6,6 +6,8 @@
 // Usage: node tools/cover_image.js <out.jpg|png> "<Home team>" "<Away team>" "<score>" --date YYYY-MM-DD
 //          [--competition "EFL Championship"]
 //          [--home-colour "#hex"] [--away-colour "#hex"] [--font path/to/font.woff2]
+//          [--mascot tools/mascot/<file>.png]  (replaces Derby's crest circle with the mascot)
+//          [--mascot-height 390] [--mascot-x <px>] [--mascot-bottom <px>]  (optional position overrides)
 // e.g.   node tools/cover_image.js hero.jpg "Southampton" "Derby County" "2 - 0" --date 2026-11-21
 //
 // Crests: tools/crests/<team-slug>.svg if present, else <team-slug>.png.
@@ -33,6 +35,10 @@ const flag = n => { const i = args.indexOf(n); return i < 0 ? null : args.splice
 const homeColour = flag('--home-colour'), awayColour = flag('--away-colour');
 const competition = flag('--competition') || 'EFL Championship';
 const date = flag('--date');
+const mascotFile = flag('--mascot');
+const mascotHeight = +(flag('--mascot-height') || 390);
+const mascotXFlag = flag('--mascot-x');       // centre of the mascot, px from the left
+const mascotBottomFlag = flag('--mascot-bottom'); // px up from the bottom edge
 const fontFile = flag('--font') || path.join(DIR, 'fonts', 'alfa-slab-one.woff2');
 const [out, home, away, score] = args;
 if (!score || !/^\d{4}-\d{2}-\d{2}$/.test(date || '')) {
@@ -51,8 +57,11 @@ const colour = (team, override) => {
 };
 const esc = s => s.replace(/&/g, '&amp;').replace(/</g, '&lt;');
 
+const isDerby = team => team === 'Derby County';
 const side = (team, x) => `
-  <div class="badge" style="left:${x - 128}px"><img src="${crest(team)}"></div>
+  ${mascotFile && isDerby(team)
+    ? `<img class="mascot" style="left:${mascotXFlag ?? x}px; bottom:${mascotBottomFlag ?? 525}px" src="${dataUri(mascotFile)}">`
+    : `<div class="badge" style="left:${x - 128}px"><img src="${crest(team)}"></div>`}
   <div class="name" style="left:${x - 360}px">${esc(team)}</div>`;
 
 const html = `<!doctype html><html><head><style>
@@ -73,6 +82,7 @@ body { width: 1920px; height: 1080px; position: relative; overflow: hidden;
         -webkit-text-stroke: 8px #000; paint-order: stroke fill; }
 .top { position: absolute; left: 0; right: 0; top: 70px; text-align: center;
        font-size: 48px; letter-spacing: 2px; -webkit-text-stroke: 6px #000; paint-order: stroke fill; }
+.mascot { position: absolute; height: ${mascotHeight}px; transform: translateX(-50%); }
 .mark { position: absolute; left: 0; right: 0; bottom: 36px; text-align: center;
         font-size: 40px; letter-spacing: 8px; text-transform: uppercase; color: rgba(255,255,255,0.6); }
 </style></head><body>
