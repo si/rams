@@ -116,7 +116,14 @@ Level on points with Bristol City, who stay a place below us on goal difference.
 
 ## In Their Words
 
-What did you make of it? Salvesen's goal was lovely, but was the first 90 minutes a fair price for it? Tell us in the comments.
+> "Pretty poor performance from Derby. Slow in transition, predictable, and a front line that carried zero threat. Lincoln were well organised but we never got behind them due to a lack of width and lack of pace. CBT and Lars rescued a largely undeserved draw."
+> — [@apancisi.bsky.social](https://bsky.app/profile/apancisi.bsky.social/post/3n523ltwtls22)
+
+> "I will never tire of Salvesen scoring for Derby, but fucking hell he and CBT bailed us out there. That's one of the worst performances we've put in for months, we definitely did not deserve a point. Hopefully Clarke isn't out for too long."
+> — [@gimjee94.bsky.social](https://bsky.app/profile/gimjee94.bsky.social/post/3n525rympb22p)
+
+> "Clarke having to go off was a blow and shows how delicate of a balance managing injuries is when you compare last week and today. Bigger picture sees us outside the bottom 3 on goal difference, which is a fair reflection of where we are and a timely reminder for anyone getting carried away."
+> — [@derbydaniel.bsky.social](https://bsky.app/profile/derbydaniel.bsky.social/post/3n4zzvwlor22e)
 
 
 ## Find More SuperRams
@@ -142,7 +149,7 @@ Preston North End — Away — Saturday 26 December 2026, KO 15:00 (7 days), Dee
 ## Still open
 
 - **Table is from BBC's Championship table (fetched 20 Dec).** All 12 Saturday games had finished and the table is headed "On Saturday 19th December". Check nothing has moved before publishing.
-- **In Their Words is a comment-seeding prompt, not fan quotes.** The fan-feed digest couldn't run (`FAN_FEED_URL` isn't set in this session), so I've not invented or searched for any. If you want real quotes, run `python3 tools/bluesky_digest.py match 2026-12-19` and swap them in.
+- **In Their Words uses three Bluesky posts you supplied** (apancisi, gimjee94, derbydaniel), text pulled from Bluesky's public API. No screenshots this time, so upload images by hand if you want them. A fourth, @iamzavagno's, is unused: it has an image attached and calls Clarke playing and Sanderson and Ward "calamitous", a harsher take than the others. gimjee94's quote contains a swear word, so check you're happy with it.
 - **Player notes are built from BBC's match data and match report, not from watching.** Add anything you saw yourself, especially on Mowatt, Hedges and Fraulo.
 - **Fixture for Boxing Day is from BBC's scores page.** fixtur.es isn't reachable from here, so the Preston date/KO isn't cross-checked against it.
 - **The "first ever home league defeat" line is BBC's.** The preview says Lincoln had never won a league game at Pride Park; the BBC report says "first ever home league defeat by the Imps". Worth a quick check against your own records.
