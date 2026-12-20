@@ -1,6 +1,8 @@
 # Socials: Derby County 1-1 Lincoln City (post-match)
 
-- **Status:** DRAFT, not posted. Awaiting Si: scheduled time or straight away?
+- **Status:** posted 20 Dec 2026, 15:09 UTC (GMT), text only, via Buffer (`--now`).
+  X: Buffer `6b27ef9a0a2e7b2b42773b37`, Bluesky: Buffer `6b27ef9c0a2e7b2b42773ca9`, both status `sent`.
+  Facebook: by hand.
 - **Context:** day-after posts pointing to the Patreon report (live now). Facts from the
   report (BBC-checked): Hackett 64', Salvesen 90+1' (assist Blackett-Taylor), 21st on 19 points
   from 22, five unbeaten, Preston away Sat 26 Dec 15:00.
