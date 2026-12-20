@@ -116,15 +116,23 @@ Level on points with Bristol City, who stay a place below us on goal difference.
 
 ## In Their Words
 
+![Bluesky post by Alvaro Pancisi (@apancisi.bsky.social), 17:59, 19 Dec 2026: "Pretty poor performance from, Derby. Slow in transition, predictable, and a front line that carried zero threat. Lincoln were well organised but we never got behind them due to a lack of width and lack of pace. CBT and Lars rescued a largely undeserved draw. #dcfcfans #dcfc"](assets/2026-12-19-derby-1-1-lincoln/bsky-apancisi.png)
+
 > "Pretty poor performance from Derby. Slow in transition, predictable, and a front line that carried zero threat. Lincoln were well organised but we never got behind them due to a lack of width and lack of pace. CBT and Lars rescued a largely undeserved draw."
 > — [@apancisi.bsky.social](https://bsky.app/profile/apancisi.bsky.social/post/3n523ltwtls22)
+
+![Bluesky post by Jimmy 🐏🏴󠁧󠁢󠁳󠁣󠁴󠁿 (@gimjee94.bsky.social), 18:38, 19 Dec 2026: "I will never tire of Salvesen scoring for Derby, but fucking hell he and CBT bailed us out there. That's one of the worst performances we've put in for months, we definitely did not deserve a point. Hopefully Clarke isn't out for too long. #dcfcfans"](assets/2026-12-19-derby-1-1-lincoln/bsky-gimjee94.png)
 
 > "I will never tire of Salvesen scoring for Derby, but fucking hell he and CBT bailed us out there. That's one of the worst performances we've put in for months, we definitely did not deserve a point. Hopefully Clarke isn't out for too long."
 > — [@gimjee94.bsky.social](https://bsky.app/profile/gimjee94.bsky.social/post/3n525rympb22p)
 
+![Bluesky post by Daniel Warwick (@derbydaniel.bsky.social), 17:29, 19 Dec 2026: "Clarke having to go off was a blow and shows how delicate of a balance managing injuries is when you compare last week and today. Bigger picture sees us outside the bottom 3 on goal difference, which is a fair reflection of where we are and a timely reminder for anyone getting carried away #dcfcfans"](assets/2026-12-19-derby-1-1-lincoln/bsky-derbydaniel.png)
+
 > "Clarke having to go off was a blow and shows how delicate of a balance managing injuries is when you compare last week and today. Bigger picture sees us outside the bottom 3 on goal difference, which is a fair reflection of where we are and a timely reminder for anyone getting carried away."
 > — [@derbydaniel.bsky.social](https://bsky.app/profile/derbydaniel.bsky.social/post/3n4zzvwlor22e)
 
+
+![Bluesky post by Ben Wright (@iamzavagno.bsky.social), 20:13, 19 Dec 2026: "Another terrible John Eustace masterclass… Horrible match. Could well be a L1 fixture next season. Set up to nullify the opposition yet again. No quality or flow to Derby’s football. Hoof! Clarke should never have been on the pitch. Morris a shell. Sanderson and Ward, calamitous. #dcfc #dcfcfans"](assets/2026-12-19-derby-1-1-lincoln/bsky-iamzavagno.png)
 
 > "Another terrible John Eustace masterclass… Horrible match. Could well be a L1 fixture next season. Set up to nullify the opposition yet again. No quality or flow to Derby's football. Hoof! Clarke should never have been on the pitch. Morris a shell. Sanderson and Ward, calamitous."
 > — [@iamzavagno.bsky.social](https://bsky.app/profile/iamzavagno.bsky.social/post/3n52d3gokr22t)
@@ -153,7 +161,7 @@ Preston North End — Away — Saturday 26 December 2026, KO 15:00 (7 days), Dee
 ## Still open
 
 - **Table is from BBC's Championship table (fetched 20 Dec).** All 12 Saturday games had finished and the table is headed "On Saturday 19th December". Check nothing has moved before publishing.
-- **In Their Words uses the four Bluesky posts you supplied** (apancisi, gimjee94, derbydaniel, iamzavagno), text pulled from Bluesky's public API. No screenshots this time, so upload images by hand if you want them. The fourth, @iamzavagno's, is in too and has an image attached, so it can be screenshotted if you want it. It's the harshest of the set. gimjee94's quote contains a swear word, so check you're happy with it.
+- **In Their Words uses the four Bluesky posts you supplied** (apancisi, gimjee94, derbydaniel, iamzavagno), with a rendered image card for each in `assets/2026-12-19-derby-1-1-lincoln/bsky-*.png`. The cards are re-created from the post text, avatar and timestamp via Bluesky's public API, not true screenshots (bsky.app is blocked here). @iamzavagno's original has a team-huddle photo attached, left off the card. It's the harshest of the set, and gimjee94's contains a swear word, so check you're happy with both.
 - **Player notes are built from BBC's match data and match report, not from watching.** Add anything you saw yourself, especially on Mowatt, Hedges and Fraulo.
 - **Fixture for Boxing Day is from BBC's scores page.** fixtur.es isn't reachable from here, so the Preston date/KO isn't cross-checked against it.
 - **The "first ever home league defeat" line is BBC's.** The preview says Lincoln had never won a league game at Pride Park; the BBC report says "first ever home league defeat by the Imps". Worth a quick check against your own records.
