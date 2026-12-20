@@ -126,6 +126,10 @@ Level on points with Bristol City, who stay a place below us on goal difference.
 > — [@derbydaniel.bsky.social](https://bsky.app/profile/derbydaniel.bsky.social/post/3n4zzvwlor22e)
 
 
+> "Another terrible John Eustace masterclass… Horrible match. Could well be a L1 fixture next season. Set up to nullify the opposition yet again. No quality or flow to Derby's football. Hoof! Clarke should never have been on the pitch. Morris a shell. Sanderson and Ward, calamitous."
+> — [@iamzavagno.bsky.social](https://bsky.app/profile/iamzavagno.bsky.social/post/3n52d3gokr22t)
+
+
 ## Find More SuperRams
 
 More Rams chat, every day, not just matchday:
@@ -149,7 +153,7 @@ Preston North End — Away — Saturday 26 December 2026, KO 15:00 (7 days), Dee
 ## Still open
 
 - **Table is from BBC's Championship table (fetched 20 Dec).** All 12 Saturday games had finished and the table is headed "On Saturday 19th December". Check nothing has moved before publishing.
-- **In Their Words uses three Bluesky posts you supplied** (apancisi, gimjee94, derbydaniel), text pulled from Bluesky's public API. No screenshots this time, so upload images by hand if you want them. A fourth, @iamzavagno's, is unused: it has an image attached and calls Clarke playing and Sanderson and Ward "calamitous", a harsher take than the others. gimjee94's quote contains a swear word, so check you're happy with it.
+- **In Their Words uses the four Bluesky posts you supplied** (apancisi, gimjee94, derbydaniel, iamzavagno), text pulled from Bluesky's public API. No screenshots this time, so upload images by hand if you want them. The fourth, @iamzavagno's, is in too and has an image attached, so it can be screenshotted if you want it. It's the harshest of the set. gimjee94's quote contains a swear word, so check you're happy with it.
 - **Player notes are built from BBC's match data and match report, not from watching.** Add anything you saw yourself, especially on Mowatt, Hedges and Fraulo.
 - **Fixture for Boxing Day is from BBC's scores page.** fixtur.es isn't reachable from here, so the Preston date/KO isn't cross-checked against it.
 - **The "first ever home league defeat" line is BBC's.** The preview says Lincoln had never won a league game at Pride Park; the BBC report says "first ever home league defeat by the Imps". Worth a quick check against your own records.
