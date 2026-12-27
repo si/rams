@@ -204,6 +204,17 @@ node tools/cover_image.js posts/assets/<slug>/hero-<slug>.jpg "<Home>" "<Away>" 
 - Si's original Canva template is still at https://canva.link/zhp1gafamj0uzsa
   if he wants to hand-tweak one.
 
+## Mascot artwork (Gemini, by hand)
+
+Si generates the mascot artwork on Gemini from the hero image. **Always build
+it around the hero image from `tools/cover_image.js`**: the club crests, the
+score and the club names stay exactly as generated. The mascot is only
+placed around those details, in a pose that suits the result (e.g. a
+shrugging ram after a late equaliser). Give Si a ready-to-paste prompt that
+says to attach the hero image, keep its crests, score and names unchanged,
+and add the mascot around them. Put it in the review TickTick task. Gemini
+chat for reference: https://share.gemini.google/cV4twxaMPHUn
+
 ## Final step before merging: Patreon handoff
 
 Before a match-post PR is merged, give Si everything he pastes into Patreon:
