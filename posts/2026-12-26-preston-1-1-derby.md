@@ -109,7 +109,14 @@ Level on points with Bristol City, ahead on goal difference only. Preston are bo
 
 ## In Their Words
 
-What was your game in one sentence? Was it Fraulo's finish, Duffy's blocks, or the 93rd minute that did it for you? Tell us in the comments.
+> "A result that is a fair reflection of the game. Didn't think we did enough to win. Took our goal well. If they'd got more of their attempts on target it could've been worse."
+> — [@derbydaniel.bsky.social](https://bsky.app/profile/derbydaniel.bsky.social/post/3n5llnj2tkk2s)
+
+> "Negative subs (imo) put us on the back foot with PNE finding their confidence going forward. 24 shots to our 14 suggested a draw is a more than fair result for us tho..."
+> — [@kev-woods.bsky.social](https://bsky.app/profile/kev-woods.bsky.social/post/3n5llghfcos2z)
+
+> "Frustrating to concede an equaliser but it was no more than PNE deserved. A battling performance but very underwhelming in terms of quality."
+> — [@apancisi.bsky.social](https://bsky.app/profile/apancisi.bsky.social/post/3n5lmv4uwps2p)
 
 
 ## Find More SuperRams
@@ -144,7 +151,7 @@ Sheffield United — Home — Tuesday 29 December 2026, KO 19:45 (3 days)
 - **Table:** from the widget on the dcfc.co.uk report (post-match, 4 hours after the final whistle). Other Boxing Day results may have shifted things since, so recheck.
 - **Next fixture:** Sheffield United (h), Tue 29 Dec, 19:45 comes from one listing (Vavel). Confirm on fixtur.es.
 - **Commentary** is based on the club's written report, not on watching. Add anything you saw. Eustace/Duffy post-match interviews are video only so no quotes used.
-- **In Their Words:** the Bluesky fan feed wasn't reachable (no `FAN_FEED_URL`), so this is a comment prompt. Swap in real fan quotes if you have them.
+- **In Their Words:** quotes supplied by Si (Bluesky, 26 Dec), text fetched from the public Bluesky API. No screenshots embedded, add them if you want the image style used for Southampton. A fourth post (@iamzavagno.bsky.social, calling for the manager's sacking) was left out to keep to 3 quotes.
 - **Player tracker:** not updated.
 
 ## Sources
