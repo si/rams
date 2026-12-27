@@ -91,11 +91,15 @@ Distance travelled: approximately 85 miles from Pride Park to Deepdale
 
 ## The Read
 
-A point at Deepdale on Boxing Day is not a bad result in isolation. Preston are bottom and desperate, and they threw everything at us for the last twenty minutes. Post, deflections, blocks, the lot.
+A point at Deepdale on Boxing Day isn't a bad result in isolation. Preston are bottom and desperate, and they threw everything at us for the last twenty minutes. Post, deflections, blocks, the lot.
 
-But we had the lead with 18 minutes left and gave it back in added time. Again. The pattern's the same one we've been moaning about since August: we hang in, we look organised, then one scrappy moment and it's gone.
+But we had the lead with 18 minutes left and gave it back in added time. Again. It's the same pattern we've been moaning about since August: we hang in, we look organised, then one scrappy moment and it's gone.
 
-Still, Derby are 21st and Preston are bottom. It's a tight, ugly bottom half and a point is a point. With Sheffield United at home on Tuesday, though, it feels like two points dropped rather than one gained.
+The subs are where the argument is. Morris and Clark came on around the hour for Salvesen and Brewster, and it was Preston who had the next twenty minutes: Mills shooting three times in a row on 68', Devine through on 70', Moran, Small, then Elrabi off the post. Fraulo's goal, in fairness, came after the changes. But plenty of you reckon the shape we ended up in invited the pressure, and the 24-14 shots count in Preston's favour doesn't argue with you.
+
+Not everyone's going to agree on that, and it's one game. What's harder to argue with is the end of it. Nobody's saying we should have been all-out attack at 1-0 up, but when your best moments come from Fraulo, Szmodics and a Cashin cross, the cure for nerves can't be to stop doing any of it.
+
+Derby are 21st, Preston bottom, and a point is a point in this bottom half. With Sheffield United at home on Tuesday, though, it feels like two points dropped rather than one gained.
 
 
 ## Standings
