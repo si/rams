@@ -30,32 +30,48 @@ shape every decision below:
 
 ## Post structure (in order)
 
+**All headings and sub-headings are real Markdown** (`##` for section
+headings, `###` for player names within "The People, Not Just the Sheet")
+— not plain-text/ALL-CAPS lines with bold applied after pasting. Established
+in the Burnley 1-1 Derby post (19 September 2026), overriding the earlier
+plain-text approach the Rotherham example used.
+
 1. **Title** — short, punchy, includes the score. e.g. "Rotherham 1-1 Derby:
    last dress rehearsal, and about a thousand of us bothered to watch it"
-2. **Public preview** (above the paywall) — one paragraph, free to all. Sets
-   up the result and the one detail worth teasing, ends on a hook pointing to
-   the paywalled section. This is the only part non-patrons ever see.
+2. **Public preview** (above the paywall) — free to all. **Break at the end
+   of each sentence** — one sentence per line/paragraph, not one dense
+   block — so it reads easily as a teaser. Sets up the result and the one
+   detail worth teasing, ends on a hook pointing to the paywalled section.
+   This is the only part non-patrons ever see.
 3. **— Paywall —** (Patreon's native "Add paywall" divider, inserted manually
    in the editor — there is no way to script this via the API/automation
    layer; see "Known constraints" below)
-4. **THE MATCH** — fixture, competition, venue, date/kick-off. Bullet list,
-   no table (Patreon's editor doesn't render markdown tables).
-5. **STARTING XI — THE RAMS** — Derby's XI only. One heading line per player:
+4. **## The Match** — no emoji. Four lines, one fact per line, in this
+   exact order: competition, fixture, date & time, venue. e.g.:
+   ```
+   ## The Match
+
+   EFL Championship, Matchday 8
+   Burnley vs Derby County
+   Saturday 19 September 2026, KO 15:00
+   Turf Moor, Burnley
+   ```
+5. **## Starting XI Rams** — Derby's XI only. One line per player:
    `<shirt-colour icon> #<squad number> — <Name>`. Use ⚪ for Derby (the
    club's identifying colour) regardless of which actual kit was worn; mark
    any unconfirmed squad number as `#TBC` rather than guessing — squad
    numbers get reissued every season and conflicting sources are common.
    Flag TBC entries explicitly to the user so they can verify before
    publishing.
-6. **SUBS — WHO CAME OFF, WHO CAME ON** — one line per substitution, minute
-   bolded as the anchor, unicode arrows mapping the change:
-   `**<minute>'** <player off> ↓ · ↑ <player on>`
-7. **THE PEOPLE, NOT JUST THE SHEET** — the heart of the post. One heading
-   per Derby player worth a mention (not every player needs one), each
-   followed by a short paragraph of personality-driven commentary. This is
-   where the sass lives — see "Tone" below. Never give the opposition this
-   treatment.
-8. **STATS SNAPSHOT** — exactly five lines, no more:
+6. **## Subs** — just "Subs", no explanatory suffix after it. One line per
+   substitution, minute bolded as the anchor, unicode arrows mapping the
+   change: `**<minute>'** <player off> ↓ · ↑ <player on>`
+7. **## The People, Not Just the Sheet** — the heart of the post. One `###`
+   sub-heading per Derby player worth a mention (not every player needs
+   one), each followed by a short paragraph of personality-driven
+   commentary. This is where the sass lives — see "Tone" below. Never give
+   the opposition this treatment.
+8. **## Stats Snapshot** — exactly five lines, no more:
    - `Goals:` `<minute>' <player> (pen if penalty)`, comma/line-separated for
      multiple
    - `Bookings:` `(<minute>) <player> (yellow/red)`, or "none reported"
@@ -72,14 +88,154 @@ shape every decision below:
      for exactly that reason, not because it was missed.
    - `Distance travelled:` miles from Pride Park — **away games only**, omit
      entirely for home fixtures
-9. **THE READ** — one short paragraph of analysis/opinion tying the match to
-   what's coming next.
-10. **WHAT'S NEXT** — the next fixture, bolded, with date/competition.
-11. **IN THEIR WORDS** — 2-3 pulled fan quotes from Bluesky/Facebook. **If
-    there's nothing to pull** (common for quiet pre-season friendlies),
+9. **## The Read** — analysis/opinion tying the match to what's coming
+   next, **broken into small paragraphs** rather than one dense block — a
+   new paragraph every 2-3 sentences or whenever the angle shifts.
+10. **## Standings** (renamed from "League Table Snapshot") — Derby's
+    position plus their nearest neighbours, above and below, in the
+    Championship table as it stands after this match.
+
+    **Generate the table image with `tools/standings_image.py`** (the
+    standard case, established with the Southampton 2-0 Derby post, 21
+    November 2026). It replaces cropping Si's screenshots. Precede the
+    image with one natural sentence giving Derby's own numbers plus who's
+    immediately above and below, so the headline fact reads even before
+    the image loads/for anyone skimming — not the terse
+    `pos. Team — P· Pts· GD` shorthand, an actual sentence:
+    "Derby are now `<pos>`(th/st/nd/rd) in the table with `<points>`
+    points from `<played>` games and a goal difference of `<GD>`, above
+    `<team below>` and below `<team above>`."
+    e.g. "Derby are now 22nd in the table with 5 points from 8 games and
+    a goal difference of -7, above Preston North End and below Bolton
+    Wanderers." Then the image directly below it.
+
+    Run, one `pos|team|played|points|gd` argument per row, top to bottom:
+    ```
+    python3 tools/standings_image.py \
+      posts/assets/<post-slug>/standings.png \
+      "20|Lincoln City|16|15|-12" "21|Watford|16|15|-14" \
+      "22|Burnley|15|10|-9" "23|Derby County|16|10|-18" \
+      "24|Preston North End|16|9|-17"
+    ```
+    Output: white background, black horizontal rules only (no vertical
+    lines), columns Pos / Team / P / Pts / GD, Derby's row in luminous
+    yellow with a thick border, and a dotted line under 21st marking the
+    relegation line. Flags: `--highlight "<team>"` (default Derby County),
+    `--relegation-after <pos>` (default 21; `0` turns it off, e.g. if the
+    five rows don't straddle the line it simply won't appear).
+
+    Embed it in the draft with alt text listing every row, so the data
+    survives for screen readers and if the image fails:
+    `![Championship table, 20th to 24th: 20 Lincoln City, P16, 15 pts, GD -12. ... 23 Derby County (highlighted), ...](assets/<post-slug>/standings.png)`
+    Send the PNG to Si as well, since Patreon needs it uploaded by hand.
+
+    Rows: two teams above and two below Derby is the default (five rows
+    total); trim to what's actually available at the very top or bottom
+    of the table (e.g. only one team below Derby if Derby's 23rd of 24).
+    Source from fixtur.es where reachable, otherwise the best corroborated
+    WebSearch summary (eflchampionship.co.uk summaries have been the most
+    complete) — **flag explicitly if the table is pulled pre-match rather
+    than confirmed post-match** (results across the whole division lag in
+    search indexes), and flag any neighbour with a game still to play
+    before the post goes out, rather than silently presenting stale
+    positions as current. Sanity-check Derby's line against the pre-match
+    table plus this result.
+
+    **If Si supplies a table screenshot instead**, crop it to the same
+    five rows and use that. **If the script can't run**, fall back to a
+    bullet list (no markdown table — see "Known constraints"), one line
+    per team, `<pos>. <Team> — P<played> · Pts<points> · GD<goal difference>`,
+    with Derby's row bolded.
+11. **## In Their Words** — 2-3 pulled fan quotes from Bluesky/Facebook,
+    **Start from the fan-feed digest** where available:
+    `python3 tools/bluesky_digest.py match <YYYY-MM-DD>` returns the
+    matchday posts from the Bluesky "Rams fans" list, with top posts by
+    engagement and links. Also mine it for the general mood and talking
+    points elsewhere in the post. If it errors (no `FAN_FEED_URL`, fixture
+    not added, Worker unreachable), say so and fall back to searching.
+    formatted as **Markdown pull quotes**: `> "<quote>"` on its own block,
+    with the attribution on the line directly after (still inside or
+    immediately below the blockquote), e.g.:
+    ```
+    > "It'll be a result that will bring many mixed emotions..."
+    > — @derbydaniel.bsky.social
+    ```
+    **If there's nothing to pull** (common for quiet pre-season friendlies),
     don't leave a placeholder gap — either cut the section or replace it with
     a direct comment-seeding prompt tied to something specific from the match
     (see the Rotherham example for how this played out).
+12. **## Find More SuperRams** — standard CTA block, identical every post,
+    pointing readers at the other channels. Always include, in this order:
+    - Bluesky: [@derbycounty.bsky.social](https://bsky.app/profile/derbycounty.bsky.social)
+    - Facebook: [Derby County Rams](https://www.facebook.com/derbycountyrams)
+    - X: [@derbycounty](https://x.com/derbycounty)
+    One short line of framing above the links (e.g. "More Rams chat, every
+    day, not just matchday:") — keep it brief, this isn't the place for more
+    sass, just a clear pointer to where the rest of the community hangs out.
+13. **## What's Next** — **the last section in the post**, after Find More
+    SuperRams. Format: team, home/away, date and time, then how many days
+    away that is from this match, e.g.:
+    ```
+    ## What's Next
+
+    Wrexham — Home — Saturday 10 October 2026, KO 15:00 (21 days)
+    ```
+    Cite [fixtur.es](https://fixtur.es) as the source for the fixture
+    date/KO (Si's preferred fixture-list reference) — link it inline, e.g.
+    "per [fixtur.es](https://fixtur.es/en/team/derby-county)". If this
+    session's WebFetch can't reach fixtur.es directly (a recurring network
+    constraint — see "Known constraints"), still cite it as the reference
+    and get the actual date/time from WebSearch, flagging if the two don't
+    obviously agree.
+
+## Hero image
+
+Generate it with `tools/cover_image.js` (1920x1080 JPG), which recreates
+Si's Canva cover style: diagonal split in each club's spot colour (home
+left, away right), crests in white circles, score in the middle, club names
+underneath in white Alfa Slab One with a black outline, "EFL Championship <Day D Mon YYYY>"
+across the top (`--competition` to change it for cup games) and a subtle
+SUPERRAMS.COM watermark bottom centre.
+
+```
+node tools/cover_image.js posts/assets/<slug>/hero-<slug>.jpg "<Home>" "<Away>" "<h> - <a>" --date YYYY-MM-DD
+```
+
+- Team names must match `tools/club_colours.json` / the crest slugs
+  (e.g. "Derby County", "Preston North End"). Derby uses the ram head
+  (`tools/crests/derby-county.svg`), everyone else their ESPN crest.
+- Override a colour with `--home-colour "#hex"` / `--away-colour "#hex"`
+  if a kit/crest colour reads better for that fixture.
+- Look at the output before using it: long names auto-shrink to stay on
+  their side of the diagonal, but check nothing crosses it.
+- Si's original Canva template is still at https://canva.link/zhp1gafamj0uzsa
+  if he wants to hand-tweak one.
+
+## Mascot artwork (Gemini, by hand)
+
+Si generates the mascot artwork on Gemini from the hero image. **Always build
+it around the hero image from `tools/cover_image.js`**: the club crests, the
+score and the club names stay exactly as generated. The mascot is only
+placed around those details, in a pose that suits the result (e.g. a
+shrugging ram after a late equaliser). Give Si a ready-to-paste prompt that
+says to attach the hero image, keep its crests, score and names unchanged,
+and add the mascot around them. Put it in the review TickTick task. Gemini
+chat for reference: https://share.gemini.google/cV4twxaMPHUn
+
+## Final step before merging: Patreon handoff
+
+Before a match-post PR is merged, give Si everything he pastes into Patreon:
+
+1. Make sure the draft has no `[bracketed]` placeholders left in the Title,
+   Public preview or Patrons-only body (check facts against ESPN/BBC first).
+2. Generate the handoff page:
+   `python3 tools/patreon_handoff.py posts/<post>.md <scratchpad>/<slug>-patreon.html`
+3. Publish it as an Artifact with `capabilities: {"downloads": true}` (so the
+   image save buttons work) and give Si the link.
+4. In chat, list the "Before you publish" checks it shows and remind him that
+   Facebook copy still goes out by hand.
+
+Only then is the PR ready to merge.
 
 ## Matchday pre-match socials
 
@@ -168,20 +324,31 @@ re-discovering it each week.
   pasting, always verify the lineup icons actually rendered before
   publishing — don't assume paste preserved them, and retype by hand in the
   editor if it didn't.
-- Bold the section headers manually after pasting; plain-text paste won't
-  carry formatting.
-- Canva MCP image generation has been unreliable in this environment
-  (permission/approval errors on save). If it fails, generate the design
-  anyway, then manually download it from the Canva web link and upload it to
-  Patreon directly — don't block the post on the automation working.
+- Draft with real Markdown headings (`##`/`###`) per "Post structure"
+  above. Patreon's editor generally converts pasted Markdown headings to
+  its own heading styles on paste, but **verify after pasting** the same
+  way as the ⚪ icon above — if a heading pastes as plain text instead,
+  reapply Patreon's heading style by hand rather than leaving it flat.
+- Don't use Canva MCP image generation for the hero image; it was
+  unreliable here. `tools/cover_image.js` replaces it (see "Hero image").
+- For a club not in `tools/crests/` or `tools/club_colours.json` (cup
+  opponents, promoted clubs), pull its crest from ESPN's team list (see
+  `tools/crests/README.md`) and add a spot colour before running the script.
+- **Network access is limited to an allow list.** Reachable: `*.bbc.co.uk`,
+  `*.dcfc.co.uk`, `site.api.espn.com` and `a.espncdn.com` (plus package
+  registries). Prefer BBC Sport's match page and ESPN's API for score,
+  lineups and the table. Most other sports sites (Sky Sports, fixtur.es,
+  worldfootball.net, Wikipedia) are blocked, so anything from them comes via
+  WebSearch snippets: flag those as search-summary-only rather than fetched
+  and cross-checked.
 
 ## Best sources by data type
 
 Learned while corroborating the Derby 1-2 Birmingham post (12-13 September
 2026), where three sources each filled a different gap the others left:
 
-- **BBC Sport's Line-ups tab** (a screenshot from Si, since direct fetch is
-  blocked — see below) was the single most reliable source for **exact
+- **BBC Sport's Line-ups tab** (BBC is on the network allow list, so try
+  fetching it first; otherwise a screenshot from Si) was the single most reliable source for **exact
   substitution minutes and individual bookings with their minute**. It's
   laid out as one row per starter with the sub who replaced them and the
   minute inline, plus a yellow/red card icon and minute next to any player
@@ -237,7 +404,13 @@ to look for each):
 - [ ] League table position for Derby and the opponent, post-match —
   Fotmob's Table tab
 - [ ] Distance from Pride Park (away games only)
-- [ ] Next fixture
+- [ ] Next fixture, per fixtur.es
+- [ ] Current league table position for Derby and their nearest neighbours,
+      rendered with `tools/standings_image.py`
+- [ ] Find More SuperRams CTA block included (standard, every post — see
+      "Post structure" #13)
+- [ ] Hero image generated with `tools/cover_image.js` and checked (see "Hero image" section)
+- [ ] Patreon handoff page generated, published and linked (see "Final step before merging")
 
 ## Reference material
 
