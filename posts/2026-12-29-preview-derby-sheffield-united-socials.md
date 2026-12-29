@@ -9,13 +9,13 @@
 ## X (`derbycounty`)
 
 ```
-Pride Park. Tuesday night. 7:45pm. Sheffield United.
+Sheffield United at Pride Park tonight, 7:45pm kick-off.
 
-They're chasing promotion, we're chasing points. Two draws on the bounce says we're getting harder to beat, so let's make it three games unbeaten and then some.
+The Blades are promotion hopefuls but haven't won away in four. Derby have stopped losing, now let's start winning. Under the lights, please.
 
 Up the Rams 🐏
 
-#dcfc
+#dcfc #dcfcfans
 ```
 
 ## Bluesky (Derby County)
