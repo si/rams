@@ -41,6 +41,8 @@ file to get the copy.
    `tools/buffer.py` based on his answer (`--due-at` with the UK offset, or
    `--now`). See `CLAUDE.md` and `tools/README.md` for the steps and channel
    IDs. Facebook isn't connected to Buffer, so that one stays copy-paste.
+   Always put the page link under the Facebook block in chat:
+   https://www.facebook.com/derbycountyrams
 
 ## Tone rules (shared with patreon-match-post)
 

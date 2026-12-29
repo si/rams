@@ -59,3 +59,9 @@ Only then is the PR ready to merge.
 Derby fans around each fixture. `tools/bluesky_digest.py` adds fixtures and
 pulls the digest (see `worker/README.md`). When drafting matchday socials,
 offer to add the fixture if it isn't already in `bluesky_digest.py fixtures`.
+
+## Facebook copy: always include the page link
+
+Whenever Facebook copy is shown in chat (socials, teasers, anything), put the
+page link directly under the text block so Si can open it and paste:
+https://www.facebook.com/derbycountyrams
