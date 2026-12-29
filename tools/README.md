@@ -91,6 +91,8 @@ posting by hand.
 (`club_colours.json`), crests in white circles (`crests/`), score and names in
 white Alfa Slab One type (`fonts/alfa-slab-one.woff2`, OFL), with "EFL Championship Sat 21 Nov 2026" style header (`--competition` overrides) and a subtle SUPERRAMS.COM watermark bottom centre. Uses the pre-installed
 Playwright/Chromium. `--home-colour` / `--away-colour` override a colour.
+`--mascot <png>` swaps Derby's crest for a mascot image (`mascot/`), with
+`--mascot-height`, `--mascot-x` and `--mascot-bottom` to position it.
 
 ## Patreon handoff
 

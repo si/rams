@@ -1,6 +1,6 @@
 ---
 name: matchday-socials
-description: Draft SuperRams pre-match hype posts for X, Bluesky and Facebook ahead of a Derby County game. Use whenever asked to draft/write "the socials" for an upcoming/tomorrow's/today's game — distinct from patreon-match-post, which is the day-after report. Triggers include "draft the socials", "matchday posts", or a fixture name plus "for tomorrow's game".
+description: Draft SuperRams pre-match hype posts for X, Bluesky and Facebook ahead of a Derby County game. Use whenever asked to draft/write "the socials" for an upcoming/tomorrow's/today's game — distinct from patreon-match-post, which is the day-after report. Triggers include "draft the socials", "matchday posts", "are Derby playing today", or a fixture name plus "for tomorrow's game".
 ---
 
 # SuperRams matchday socials
@@ -20,8 +20,9 @@ file to get the copy.
 
 ## Process
 
-1. Find the actual fixture (opponent, venue, kick-off, date) — web search if
-   not obviously known.
+1. Find the actual fixture (opponent, venue, kick-off, date) from BBC Sport or
+   dcfc.co.uk, or web search if those don't load. Offer to add it to the fan
+   feed if it's missing (see `CLAUDE.md`).
 2. Pull current form/context (recent results, league position) to ground the
    tone — don't write generic hype divorced from how the season's actually
    going.
@@ -32,17 +33,30 @@ file to get the copy.
      wall of text. Longer copy loses that formatting, so don't let it run
      on.
    - X and Bluesky stay tight too, but aren't bound by that 120-char cap.
-4. Save the draft to `posts/<date>-preview-<opponent>-socials.md` (same
+     Limits are 280 characters on X and 300 on Bluesky.
+4. Save the draft to `posts/<YYYY-MM-DD>-preview-<home>-<away>-socials.md` (same
    `posts/` folder the Patreon reports use), with a short front-matter note
    on status/context/what's unverified (e.g. no confirmed XI yet).
 5. Reply in chat with the three text blocks, ready to copy-paste.
 6. **Ask Si whether he wants the X and Bluesky posts scheduled for a specific
-   time or posted straight away**, then send them to Buffer with
-   `tools/buffer.py` based on his answer (`--due-at` with the UK offset, or
-   `--now`). See `CLAUDE.md` and `tools/README.md` for the steps and channel
+   time, posted straight away or queued**, then send them to Buffer with
+   `tools/buffer.py` based on his answer (`--due-at` with the UK offset,
+   `--now`, or neither for the queue). Never post before he answers. See `CLAUDE.md` and `tools/README.md` for the steps and channel
    IDs. Facebook isn't connected to Buffer, so that one stays copy-paste.
    Always put the page link under the Facebook block in chat:
    https://www.facebook.com/derbycountyrams
+7. **In the scheduled daily check**, or if Si asks for a reminder, create a
+   TickTick task in the **🐏Rams** project (`6a6d92ca5ef551dc12627923`) titled
+   `Review matchday socials — <fixture> (<KO time> KO)`, due 6 hours before
+   kick-off, with the draft file path in the task content.
+
+## Patreon teasers (after the report is published)
+
+Once Si has published the match report, he may ask for teasers linking to it.
+Example: `posts/2026-12-26-preston-1-1-derby-patreon-teaser-socials.md`.
+Same steps from saving the draft onwards, with these differences: include the Patreon link with
+tracking parameters stripped (on Facebook too, so the 120-character big-text
+rule doesn't apply), and ask whether to attach the hero or mascot image.
 
 ## Tone rules (shared with patreon-match-post)
 
@@ -64,5 +78,5 @@ file to get the copy.
   cross-channel plug doesn't fit, and Facebook's version is capped at
   ~120 characters with no room for one anyway. That CTA block is standard
   on the longer-form Patreon match report instead (see
-  `patreon-match-post`'s "FIND MORE SUPERRAMS" section) — don't duplicate
+  `patreon-match-post`'s "Find More SuperRams" section) — don't duplicate
   it here.
