@@ -26,11 +26,10 @@ why it didn't work rather than re-discovering it each week:
 - **Buffer** (already connected, MCP available) doesn't expose follower/like
   counts anywhere in its API — `get_channel` returns posting schedule and
   config, not audience size, and `get_aggregated_post_metrics` is post-level
-  engagement (reactions/comments/reach), not profile totals. It's also not
-  currently connected to any of the three SuperRams accounts — only Si's
-  personal Threads/Bluesky/LinkedIn, and the org's plan caps out at 3
-  channels total, so adding SuperRams' accounts would mean dropping one of
-  those first.
+  engagement (reactions/comments/reach), not profile totals. The MCP
+  connector is also signed in to a different account. SuperRams' X and
+  Bluesky are on their own Buffer account, used for posting through
+  `tools/buffer.py` (see `tools/README.md`).
 - **Direct fetches from this session** (Bash/curl, WebFetch) are blocked by
   the environment's network egress policy for social platform domains —
   confirmed against `bsky.app` and `public.api.bsky.app` directly (both

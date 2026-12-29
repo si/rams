@@ -1,6 +1,6 @@
 # Derby 1-2 Birmingham City — day-after Patreon draft
 
-- **Status:** Ready to copy-paste into Patreon. Source facts pulled from
+- **Status:** Published on Patreon (September 2026). Source facts pulled from
   `posts/2026-09-12-derby-birmingham-social-prematch.md`, corroborated
   against the official club match report (dcfc.co.uk) for chance-by-chance
   detail, subs and attendance.
