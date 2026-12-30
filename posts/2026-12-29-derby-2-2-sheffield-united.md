@@ -150,15 +150,13 @@ Blackburn Rovers — Home — Friday 1 January 2027, KO 15:00 (3 days)
 
 - **Hero image:** `assets/2026-12-29-derby-2-2-sheffield-united/hero-2026-12-29-derby-2-2-sheffield-united.jpg` (checked).
 - **Standings image:** `assets/2026-12-29-derby-2-2-sheffield-united/standings.png` (checked).
-- **Mascot/artwork:** to be generated on Gemini by Si (prompt in the TickTick task).
+- **Mascot artwork:** Gemini version built on the hero, `assets/2026-12-29-derby-2-2-sheffield-united/mascot-2026-12-29-derby-2-2-sheffield-united.jpg`. Check the Sheffield United crest: the year reads "1989" instead of 1889.
 
 ## Still open
 
 - **Resolved from BBC Sport (screenshot supplied by Si):** XI with squad numbers, 3-4-2-1, subs (Morris 72', Ward 81'), goals (Morris pen 44', Salvesen 45', Ayew 62', Brereton Díaz 80') with assists, referee Robert Madley.
 - **Bookings:** none appear on the BBC line-ups screenshot, but the icons are small. Double-check, and note the club report doesn't mention any.
-- **Attendance:** 29,700 (3,099 Blades) is from the dcfc.co.uk report, not BBC.
-- **Table:** from the dcfc.co.uk table page (Matchday 24, Derby on 24 played). Check no other clubs have played since.
-- **Next fixture:** Blackburn (h), Fri 1 Jan, 15:00 is from dcfc.co.uk. Confirm on fixtur.es.
+- **Table, Blackburn fixture, attendance:** confirmed by Si (30 Dec).
 - **Commentary** is based on the club report and BBC data, not on watching. Add anything you saw. Eustace/Cashin interviews are video only, so no manager quotes.
 - **Fan quotes:** supplied by Si (Bluesky, 29-30 Dec), text fetched from the public Bluesky API. No screenshots embedded. The Brewster LWB and Sanderson/Clark remarks in The People are Tim Whitemore's opinion, quoted, not mine.
 - **Player tracker:** not updated.
