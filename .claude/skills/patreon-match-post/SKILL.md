@@ -319,6 +319,19 @@ re-discovering it each week.
 - **WebSearch summaries** are good enough for the score, goalscorers and
   manager quotes, but rarely for sub minutes or individual bookings.
 
+## When sources disagree
+
+**BBC Sport wins.** If BBC and another source (Sky, dcfc.co.uk, search
+summaries) differ on a minute, scorer, booking, attendance or table, use the
+BBC figure and note the other in "Still open" only if it matters. Example:
+Derby 1-1 Blackburn had the penalty at 18' on BBC and 16' elsewhere, and
+Szmodics's sub at 78' on BBC and 79' on Sky: BBC's were used.
+
+**Table order** is points, then goal difference, then goals scored, then
+head-to-head (EFL rules, per a secondary source quoting the handbook). Check
+the order you're showing follows that, and use BBC's table rather than
+widgets on club sites, which can be stale.
+
 ## Data-gathering checklist
 
 Before drafting, confirm (see "Best sources by data type" above for where

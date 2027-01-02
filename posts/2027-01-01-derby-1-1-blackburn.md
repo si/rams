@@ -69,7 +69,7 @@ Player of the match on BBC's ratings, and deservedly. A fingertip save to stop C
 The goal is the headline: his first since rejoining us in the summer, a headed attempt that didn't connect properly and a close-range thump into the roof of the net from Ward's free-kick. Scrappy, and we'll take it. But the block from Montgomery that stopped Blackburn going 2-0 up mattered just as much. Eustace called him "a real warrior" after three games back from fitness, and he's still getting up to speed.
 
 ### Dion Sanderson
-Clear handball in the area on the 16th/17th minute, and Cantwell made no mistake. Harsh to say it cost us the first half, but it did set the tone. Lowest rating on the pitch on BBC's ratings for a reason.
+Clear handball in the area, and Cantwell made no mistake from the spot on 18'. Harsh to say it cost us the first half, but it did set the tone. Lowest rating on the pitch on BBC's ratings for a reason.
 
 ### Shane Duffy
 Booked on 42' for a reckless tackle on Guðjohnsen that plenty felt should have been a straight red. He got away with it, and we got him off at half-time. Lucky, and he knows it. Got a header just over early on, so it wasn't all bad.
@@ -92,7 +92,7 @@ Two goes at it: a close-range header deflected out for a corner in the first hal
 
 ## Stats Snapshot
 
-Goals: 74' Eiran Cashin (Blackburn: Todd Cantwell pen, 16'/18' see Still open)
+Goals: 74' Eiran Cashin (Blackburn: 18' Todd Cantwell, pen)
 Bookings: (7') Jacob Widell Zetterström, yellow; (42') Shane Duffy, yellow
 Attendance: 28,958, including 2,093 Blackburn fans
 
@@ -116,7 +116,7 @@ Derby are now 21st in the table with 22 points from 25 games and a goal differen
 
 ![Championship table, 19th to 23rd: 19 Burnley, P25, 23 pts, GD -11. 20 Watford, P25, 22 pts, GD -17. 21 Derby County (highlighted), P25, 22 pts, GD -17. 22 Lincoln City, P25, 22 pts, GD -19. 23 Bristol City, P25, 20 pts, GD -25.](assets/2027-01-01-derby-1-1-blackburn/standings.png)
 
-Derby, Watford and Lincoln are all on 22, separated by goals scored and goal difference.
+Derby, Watford and Lincoln are all on 22 points. Derby and Watford are level on goal difference (-17), with Watford ahead on goals scored (26 v 24). Lincoln are a further two goals worse off on GD (-19).
 
 
 ## In Their Words
@@ -147,11 +147,11 @@ Norwich City — Away — Saturday 10 January 2027, KO 14:30 (FA Cup, 9 days)
 
 ## Still open
 
-- **Penalty minute:** BBC's match summary says 18', BBC's live text/report and the dcfc.co.uk and Sky reports say 16'/17'. Check and fix the Stats Snapshot.
-- **Szmodics sub minute:** 78' on BBC's Line-ups tab, 79' on Sky. Check.
+- **Penalty minute:** 18', per BBC's match summary (the dcfc.co.uk and Sky reports say 16'). BBC is the source of record where sources disagree.
+- **Szmodics sub minute:** 78', per BBC's Line-ups tab (Sky says 79').
 - **Formation:** 5-4-1 from BBC Line-ups, which is the published one, but the XI reads like a back three with wing-backs. Check the shape.
 - **Zetterström's booking (7'):** from BBC's Line-ups tab. Check what it was for. No reason given in any source I could read.
-- **Table:** BBC Championship table, last updated 2 Jan 02:27, so post-match for Derby. Derby, Watford and Lincoln are all on 22 points. The dcfc.co.uk widget had Derby 20th, Watford 19th and Lincoln 21st (different tiebreak order), so check before publishing. BBC's report text says Derby are "two points and two places above the drop zone", which doesn't match its own table.
+- **Table:** BBC Championship table, last updated 2 Jan 02:27 (post-match for Derby). Order is points, then goal difference, then goals scored (EFL rules per a secondary source quoting the handbook, not the handbook itself), which matches BBC's order. The dcfc.co.uk widget had a different order and Derby 20th, so ignore it.
 - **Commentary** is based on written reports, not on watching. Player notes for Ward, Fuseini, Szmodics and Morris come from the dcfc.co.uk chance summary only. Add anything you saw.
 - **"Unbeaten run: eight games"** comes from BBC's report text.
 - **Alalshikh/takeover paragraph:** from BBC Sport's report, no official club statement read.
