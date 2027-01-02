@@ -121,7 +121,17 @@ Derby, Watford and Lincoln are all on 22 points. Derby and Watford are level on 
 
 ## In Their Words
 
-What did you make of the Alalshikh takeover talk and the display against Blackburn? Tell us in the comments.
+> "As much as we have thrown points away this season that was a robbery. Terrible mess of a display. Some good performances amongst the rubble, Cashin MOTM, JWZ superb & Fraulo fine. CBT very good (again) when given time. Desperate for 1st choice players to return. Now for the chaos..."
+> — [@timwhitemore.bsky.social](https://bsky.app/profile/timwhitemore.bsky.social/post/3n62ogao7v22o)
+
+> "That can continues to be kicked down the road after that. So flat. Only turned up for one half in the last two games. Gave it a ago after the break but a game littered with mistakes. They'll probably be frustrated they've not won it. It all feels strange at the moment."
+> — [@derbydaniel.bsky.social](https://bsky.app/profile/derbydaniel.bsky.social/post/3n62odxh5ek2k)
+
+> "I think we have a new owner and if we have to have him. Then he needs to spend big in January. We have a lack of quality in most areas bar our GK. Derby are painful to watch."
+> — [@mimij9.bsky.social](https://bsky.app/profile/mimij9.bsky.social/post/3n62ocl6yxk2l)
+
+> "JE was a defensive midfielder. He is obviously lacking ideas about attacking. I thought the guy from Man City would have had some effect in that area? what we need is a Steve Maclaren(some one who was ahead of the game) as a coach (not manager!) with good man manager."
+> — [@kev-woods.bsky.social](https://bsky.app/profile/kev-woods.bsky.social/post/3n62q6izgi22t)
 
 
 ## Find More SuperRams
@@ -156,7 +166,7 @@ Norwich City — Away — Saturday 10 January 2027, KO 14:30 (FA Cup, 9 days)
 - **"Unbeaten run: eight games"** comes from BBC's report text.
 - **Alalshikh/takeover paragraph:** from BBC Sport's report, no official club statement read.
 - **Next fixture:** Norwich City (a), FA Cup, Sat 10 Jan, 14:30. BBC's Derby fixtures page lists the 14:30 KO, the date comes from a search summary only. Confirm on fixtur.es.
-- **In Their Words:** fan feed digest unavailable (`FAN_FEED_URL` not set in this session), so a comment prompt is used. Si to supply posts.
+- **In Their Words:** four Bluesky posts supplied by Si (1 Jan), text fetched from the public Bluesky API, trailing hashtags dropped, paragraph breaks in @mimij9's post joined. No screenshots embedded. In @kev-woods's post "JE" is Eustace; fine for Patreon readers, but say if you'd rather trim it.
 - **Player tracker:** not updated.
 
 ## Sources
