@@ -165,7 +165,7 @@ Norwich City — Away — Saturday 10 January 2027, KO 14:30 (FA Cup, 9 days)
 - **Commentary** is based on written reports, not on watching. Player notes for Ward, Fuseini, Szmodics and Morris come from the dcfc.co.uk chance summary only. Add anything you saw.
 - **"Unbeaten run: eight games"** comes from BBC's report text.
 - **Alalshikh/takeover paragraph:** from BBC Sport's report, no official club statement read.
-- **Next fixture:** Norwich City (a), FA Cup, Sat 10 Jan, 14:30. BBC's Derby fixtures page lists the 14:30 KO, the date comes from a search summary only. Confirm on fixtur.es.
+- **Next fixture:** Norwich City (a), FA Cup, Sat 10 Jan, 14:30, confirmed by Si.
 - **In Their Words:** four Bluesky posts supplied by Si (1 Jan), text fetched from the public Bluesky API, trailing hashtags dropped, paragraph breaks in @mimij9's post joined. No screenshots embedded. In @kev-woods's post "JE" is Eustace; fine for Patreon readers, but say if you'd rather trim it.
 - **Player tracker:** not updated.
 
