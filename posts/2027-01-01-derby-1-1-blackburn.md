@@ -159,8 +159,8 @@ Norwich City — Away — Saturday 10 January 2027, KO 14:30 (FA Cup, 9 days)
 
 - **Penalty minute:** 18', per BBC's match summary (the dcfc.co.uk and Sky reports say 16'). BBC is the source of record where sources disagree.
 - **Szmodics sub minute:** 78', per BBC's Line-ups tab (Sky says 79').
-- **Formation:** 5-4-1 from BBC Line-ups, which is the published one, but the XI reads like a back three with wing-backs. Check the shape.
-- **Zetterström's booking (7'):** from BBC's Line-ups tab. Check what it was for. No reason given in any source I could read.
+- **Resolved from BBC Sport Line-ups tab (screenshot supplied by Si):** 5-4-1 formation (flat back five, Ward and Hedges at either end, Morris in the four), squad numbers, sub minutes (Salvesen, Duffy and Hedges 46', Szmodics 78'), yellows for Zetterström 7' and Duffy 42'. Referee Tom Reeves.
+- **Zetterström's booking (7'):** from BBC's Line-ups tab. Confirmed on BBC, but no source I could read says what it was for.
 - **Table:** BBC Championship table, last updated 2 Jan 02:27 (post-match for Derby). Order is points, then goal difference, then goals scored (EFL rules per a secondary source quoting the handbook, not the handbook itself), which matches BBC's order. The dcfc.co.uk widget had a different order and Derby 20th, so ignore it.
 - **Commentary** is based on written reports, not on watching. Player notes for Ward, Fuseini, Szmodics and Morris come from the dcfc.co.uk chance summary only. Add anything you saw.
 - **"Unbeaten run: eight games"** comes from BBC's report text.
